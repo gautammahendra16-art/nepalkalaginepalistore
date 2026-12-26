@@ -1,0 +1,1882 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>नेपालका लागि नेपाली स्टोर | तिलोत्तमा–५, मणिग्राम, रुपन्देही</title>
+  <meta name="description" content="नेपालका लागि नेपाली स्टोर (तिलोत्तमा–५, मणिग्राम, रुपन्देही) — शुद्ध नेपाली रैथाने अन्न, पिठो, सातु, दाल, गुन्द्रुक, भाँगो, सिलाम, मह, अनदी/टाइचिन चामल तथा हेम्प र अल्लोका तयारी कपडाको डिजिटल क्याटलग।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #f7f4ee;
+      --content: #f7f4ee;
+      --card: #ffffff;
+      --sidebar: #f2ede3;
+      --card-border: #e6dfd1;
+      --border: #ddd5c5;
+      --foreground: #1f2922;
+      --muted-foreground: #5c665f;
+      --placeholder: #8a928c;
+      --primary: #2d5a3d;
+      --primary-foreground: #ffffff;
+      --secondary: #e7efe9;
+      --secondary-foreground: #234730;
+      --accent: #b86b24;
+      --link: #2d5a3d;
+      --success: #16803c;
+      --warning: #b45309;
+      --error: #b91c1c;
+    }
+    body {
+      font-family: 'Noto Sans Devanagari', 'Inter', system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .tab-active {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .product-card {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+    }
+    .sheet-enter {
+      animation: slideUp 0.22s ease-out;
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .drawer-enter {
+      animation: slideLeft 0.22s ease-out;
+    }
+    @keyframes slideLeft {
+      from { opacity: 0; transform: translateX(24px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    .toast-enter {
+      animation: fadeToast 0.2s ease-out;
+    }
+    @keyframes fadeToast {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+
+  <!-- Owner Notice Bar -->
+  <div id="demoNotice" class="bg-[var(--card)] border-b border-[var(--border)]">
+    <div class="max-w-6xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2 text-[var(--muted-foreground)] min-w-0">
+        <span class="inline-block w-2 h-2 rounded-full bg-[var(--success)] shrink-0"></span>
+        <span>बुद्धपथ, मणिग्राम — वास्तविक मूल्य सूची अद्यावधिक गरिएको छ। कपडा/जुत्ता/झोलाको मूल्य डिजाइन अनुसार तय हुनेछ।</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="openSettingsFromBanner" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--primary)] font-medium cursor-pointer transition">
+          पसल सेटिङ
+        </button>
+        <button id="dismissNotice" type="button" class="px-1.5 py-1 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer" aria-label="सूचना बन्द गर्नुहोस्">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-30 bg-[var(--background)]/95 backdrop-blur border-b border-[var(--border)]">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-[var(--primary)]/12 border border-[var(--primary)]/25 flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg viewBox="0 0 32 32" class="w-6 h-6" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 24 L13 10 L18.5 18.5 L21.5 14 L27 24 Z" />
+            <path d="M16 4 C19.5 4 21 6.5 21 9 C18.5 9 16 7.5 16 4 Z" fill="var(--primary)" fill-opacity="0.25" />
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <h1 id="storeTitle" class="text-base sm:text-lg font-bold tracking-tight truncate text-[var(--foreground)]">
+            नेपालका लागि नेपाली स्टोर
+          </h1>
+          <p id="storeSubtitle" class="text-xs text-[var(--muted-foreground)] truncate">
+            बुद्धपथ, मणिग्राम चोकबाट पूर्व पहिलो देब्रे गल्ली, तिलोत्तमा–५
+          </p>
+        </div>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="openQrTipsBtn" type="button" title="डिजिटल प्रयोग र QR जानकारी" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition">
+          <svg class="w-4 h-4 text-[var(--muted-foreground)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+            <path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M20 20h-3v-3"/>
+          </svg>
+          जानकारी
+        </button>
+
+        <button id="openSettingsBtn" type="button" title="पसल सेटिङ र मूल्य सम्पादन" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition">
+          <svg class="w-4 h-4 text-[var(--muted-foreground)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09c-.658.003-1.25.396-1.51 1z"/>
+          </svg>
+          <span class="hidden md:inline">पसल सेटिङ</span>
+        </button>
+
+        <button id="openCartBtn" type="button" class="relative inline-flex items-center gap-2 px-3 sm:px-3.5 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 cursor-pointer transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="hidden sm:inline">कार्ट</span>
+          <span id="cartCountBadge" class="inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-[var(--background)] text-[var(--foreground)] text-xs font-bold tabular-nums">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-5 space-y-6 pb-24">
+
+    <!-- Hero Banner -->
+    <section class="rounded-2xl bg-[var(--card)] border border-[var(--border)] p-5 sm:p-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-5">
+        <div class="space-y-2.5 max-w-2xl">
+          <div class="flex flex-wrap items-center gap-2 text-xs text-[var(--muted-foreground)]">
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium">
+              बुद्धपथ, मणिग्राम (तिलोत्तमा–५)
+            </span>
+            <span>·</span>
+            <span>बुटवल–मणिग्राम–भैरहवा र देशभर डेलिभरी</span>
+          </div>
+          <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[var(--foreground)] leading-snug">
+            शुद्ध नेपाली रैथाने अन्न, परम्परागत खाद्यवस्तु र जुत्तादेखि टोपी–झोलासम्म हेम्प–अल्लो पहिरन
+          </h2>
+          <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+            सामान छान्नुहोस्, परिमाण तय गर्नुहोस् र सिधै <strong class="text-[var(--foreground)]">WhatsApp</strong> बाट अर्डर पठाउनुहोस्। प्रत्येक सामानमा क्लिक गरी प्रयोग र फाइदा पनि हेर्न सक्नुहुन्छ।
+          </p>
+          <div class="pt-1 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-[var(--muted-foreground)]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-[var(--success)]"></span>१००% स्थानीय/अर्ग्यानिक</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-[var(--success)]"></span>Fonepay / eSewa / Khalti / नगद</span>
+            <span id="storeHoursDisplay" class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-[var(--primary)]"></span>खुल्ने समय: बिहान ९:०० – बेलुका ६:००</span>
+          </div>
+        </div>
+
+        <!-- Quick Order / Store Contact Card -->
+        <div class="shrink-0 w-full md:w-72 rounded-xl bg-[var(--background)] border border-[var(--border)] p-4 space-y-2.5">
+          <div class="flex items-center justify-between text-xs">
+            <span class="text-[var(--muted-foreground)] font-medium">सिधै सम्पर्क र लोकेसन</span>
+            <span id="phoneStatusPill" class="px-2 py-0.5 rounded-full text-xs bg-[var(--success)]/15 text-[var(--foreground)] border border-[var(--success)]/30">सक्रिय</span>
+          </div>
+          <div class="space-y-1 text-xs">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[var(--muted-foreground)]">फोन (Call):</span>
+              <a id="storeCallLink" href="tel:+9779844786042" class="font-mono font-semibold text-[var(--foreground)] hover:text-[var(--primary)]">9844786042</a>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[var(--muted-foreground)]">WhatsApp:</span>
+              <span id="storePhoneDisplay" class="font-mono font-semibold text-[var(--foreground)]">9847090160</span>
+            </div>
+          </div>
+          <div class="flex gap-2 pt-0.5">
+            <button id="quickWhatsAppBtn" type="button" class="flex-1 py-2 px-3 rounded-lg bg-[var(--success)] text-[var(--background)] text-xs font-semibold hover:opacity-90 cursor-pointer transition">
+              WhatsApp अर्डर
+            </button>
+            <button id="copyAddressBtn" type="button" class="py-2 px-3 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] text-xs font-medium hover:border-[var(--primary)] cursor-pointer transition">
+              ठेगाना कपी
+            </button>
+          </div>
+          <div class="flex gap-2 pt-0.5 text-xs">
+            <a id="googleMapLink" href="https://maps.app.goo.gl/gwdLnsaRQ8HYZotCA?g_st=ac" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-1.5 px-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--primary)] font-medium transition">
+              Google Maps
+            </a>
+            <a id="facebookPageLink" href="https://www.facebook.com/share/1AF4RDrXRo/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-1.5 px-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--primary)] font-medium transition">
+              Facebook पेज
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search + Category Filter Strip -->
+    <section class="space-y-3" aria-label="सामान खोज र श्रेणी छनोट">
+      <div class="flex flex-col sm:flex-row gap-2.5 sm:items-center justify-between">
+        <!-- Search Input -->
+        <div class="relative flex-1 max-w-md">
+          <svg class="w-4 h-4 text-[var(--muted-foreground)] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="खोज्नुहोस्... (जस्तै: कोदो, सातु, हेम्प, गुन्द्रुक, sattu, anadi)"
+            class="w-full pl-9 pr-8 py-2.5 rounded-xl bg-[var(--card)] border border-[var(--border)] text-sm text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]"
+          />
+          <button id="clearSearchBtn" type="button" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-[var(--muted-foreground)] hover:text-[var(--foreground)] text-xs cursor-pointer" aria-label="खोज खाली गर्नुहोस्">✕</button>
+        </div>
+
+        <div class="flex items-center justify-between sm:justify-end gap-2 text-xs text-[var(--muted-foreground)]">
+          <span id="resultCount" class="tabular-nums">० सामग्री</span>
+          <label class="inline-flex items-center gap-1.5 cursor-pointer select-none">
+            <input id="onlyAvailableToggle" type="checkbox" class="accent-[var(--primary)]" />
+            <span>उपलब्ध मात्र</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Category Pills (Horizontally scrollable on mobile) -->
+      <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="उत्पादनका श्रेणीहरू"></div>
+    </section>
+
+    <!-- Product Grid -->
+    <section aria-label="उत्पादन सूची">
+      <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div id="emptyState" class="hidden text-center py-12 px-4 rounded-2xl bg-[var(--card)] border border-[var(--border)]">
+        <p class="text-sm font-medium text-[var(--foreground)]">तपाईंले खोज्नुभएको सामान भेटिएन।</p>
+        <p class="text-xs text-[var(--muted-foreground)] mt-1">अरू शब्दले खोज्नुहोस् वा सबै श्रेणीमा हेर्नुहोस्।</p>
+        <button id="resetFiltersBtn" type="button" class="mt-3 px-3.5 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-medium cursor-pointer hover:opacity-90">सबै सामान देखाउनुहोस्</button>
+      </div>
+    </section>
+
+    <!-- Delivery & Payment Info Footer Section -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-3.5 pt-2">
+      <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 space-y-1.5">
+        <h3 class="text-sm font-semibold text-[var(--foreground)]">डेलिभरी सुविधा</h3>
+        <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+          बुद्धपथ (मणिग्राम चोकबाट पूर्व पहिलो देब्रे गल्ली) बाट सिधै लिन सकिने (निःशुल्क)। बुटवल, तिलोत्तमा, देवदह र भैरहवामा सोही दिन डेलिभरी तथा नेपालभर कुरियर (NCM) सेवा उपलब्ध छ।
+        </p>
+      </div>
+      <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 space-y-1.5">
+        <h3 class="text-sm font-semibold text-[var(--foreground)]">भुक्तानीका माध्यम</h3>
+        <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+          Fonepay / NepalPay QR, eSewa, Khalti, Mobile Banking वा डेलिभरीमा नगद (Cash on Delivery) मार्फत सुरक्षित भुक्तानी गर्न सकिन्छ।
+        </p>
+      </div>
+      <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 space-y-1.5">
+        <h3 class="text-sm font-semibold text-[var(--foreground)]">कोसेली र थोक अर्डर</h3>
+        <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+          विदेश जाने/पठाउने आफन्तका लागि airtight प्याकिङमा कोसेली बक्स र रेस्टुरेन्ट/पसलका लागि थोक अर्डरको विशेष व्यवस्था छ।
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-[var(--border)] pt-5 pb-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+      <span>© <span id="footerStoreName">नेपालका लागि नेपाली स्टोर</span> · बुद्धपथ, मणिग्राम, तिलोत्तमा–५, रुपन्देही</span>
+      <span class="text-center sm:text-right">
+        Google Maps: <strong class="text-[var(--foreground)]">Nepalka lagi nepali store</strong> · Facebook: <strong class="text-[var(--foreground)]">नेपालका लागि नेपाली स्टोर</strong>
+      </span>
+    </footer>
+  </main>
+
+  <!-- Floating Mobile Cart Bar -->
+  <div id="mobileCartBar" class="hidden fixed bottom-3 left-3 right-3 z-20 sm:hidden">
+    <button id="mobileCartBarBtn" type="button" class="w-full py-3 px-4 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] shadow-lg flex items-center justify-between text-sm font-semibold cursor-pointer">
+      <span id="mobileCartSummary">० सामग्री छानिएको</span>
+      <span>कार्ट हेर्नुहोस् →</span>
+    </button>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div id="detailModal" class="hidden fixed inset-0 z-40 bg-black/50 backdrop-blur-[2px] flex items-end sm:items-center justify-center p-0 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="sheet-enter w-full sm:max-w-lg max-h-[90vh] overflow-y-auto rounded-t-2xl sm:rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-xl">
+      <div class="p-4 border-b border-[var(--border)] flex items-start justify-between gap-3">
+        <div class="min-w-0">
+          <span id="detailCategory" class="text-xs font-medium text-[var(--primary)]"></span>
+          <h3 id="detailTitle" class="text-lg font-bold text-[var(--foreground)] mt-0.5"></h3>
+          <p id="detailSubtitle" class="text-xs text-[var(--muted-foreground)]"></p>
+        </div>
+        <button id="closeDetailBtn" type="button" class="p-1.5 rounded-lg text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--background)] cursor-pointer" aria-label="बन्द गर्नुहोस्">✕</button>
+      </div>
+      <div class="p-4 sm:p-5 space-y-4">
+        <div class="flex items-center gap-4">
+          <div id="detailIconBox" class="w-20 h-20 rounded-2xl border border-[var(--border)] flex items-center justify-center shrink-0"></div>
+          <div class="space-y-1">
+            <div id="detailPrice" class="text-lg font-bold text-[var(--foreground)] tabular-nums"></div>
+            <div id="detailOrigin" class="text-xs text-[var(--muted-foreground)]"></div>
+            <div id="detailStockBadge" class="inline-block text-xs px-2 py-0.5 rounded-full"></div>
+          </div>
+        </div>
+        <p id="detailDesc" class="text-sm text-[var(--foreground)] leading-relaxed"></p>
+        <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 space-y-1.5">
+          <div class="text-xs font-semibold text-[var(--primary)]" id="detailTipHeading">प्रयोग / पकाउने तरिका</div>
+          <p id="detailTip" class="text-xs text-[var(--muted-foreground)] leading-relaxed"></p>
+        </div>
+        <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 space-y-1.5">
+          <div class="text-xs font-semibold text-[var(--foreground)]">मुख्य विशेषता</div>
+          <ul id="detailHighlights" class="text-xs text-[var(--muted-foreground)] space-y-1 list-disc list-inside"></ul>
+        </div>
+        <div class="flex items-center gap-2 pt-1">
+          <div id="detailVariantWrap" class="hidden flex-1">
+            <select id="detailVariantSelect" class="w-full py-2.5 px-3 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]"></select>
+          </div>
+          <button id="detailAddBtn" type="button" class="flex-1 py-2.5 px-4 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-sm font-semibold hover:opacity-90 cursor-pointer transition">
+            कार्टमा थप्नुहोस्
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="hidden fixed inset-0 z-40 bg-black/50 backdrop-blur-[2px] flex justify-end" role="dialog" aria-modal="true" aria-label="अर्डर कार्ट">
+    <div class="drawer-enter w-full max-w-md h-full bg-[var(--card)] border-l border-[var(--border)] flex flex-col shadow-2xl">
+      <div class="p-4 border-b border-[var(--border)] flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-bold text-[var(--foreground)]">तपाईंको अर्डर कार्ट</h3>
+          <p class="text-xs text-[var(--muted-foreground)]">सामग्री पक्का गरेर WhatsApp मा पठाउनुहोस्</p>
+        </div>
+        <button id="closeCartBtn" type="button" class="p-1.5 rounded-lg text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--background)] cursor-pointer" aria-label="कार्ट बन्द गर्नुहोस्">✕</button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-4 space-y-4">
+        <div id="cartItemsList" class="space-y-2.5"></div>
+
+        <div id="cartEmptyMsg" class="hidden text-center py-10 space-y-2">
+          <p class="text-sm font-medium text-[var(--foreground)]">कार्ट अहिले खाली छ।</p>
+          <p class="text-xs text-[var(--muted-foreground)]">क्याटलगबाट सामान छानेर अर्डर सुरु गर्नुहोस्।</p>
+        </div>
+
+        <!-- Customer / Delivery Form -->
+        <div id="cartCheckoutSection" class="space-y-3 pt-2 border-t border-[var(--border)]">
+          <h4 class="text-xs font-semibold uppercase tracking-wide text-[var(--muted-foreground)]">डेलिभरी विवरण</h4>
+          <div class="grid grid-cols-1 gap-2.5">
+            <input id="custName" type="text" placeholder="तपाईंको नाम *" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+            <input id="custPhone" type="tel" placeholder="सम्पर्क नम्बर (जस्तै: 98XXXXXXXX)" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+            <select id="deliveryMethod" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]">
+              <option value="मणिग्राम पसलबाट लिने (निःशुल्क)">मणिग्राम पसलबाट लिने (निःशुल्क)</option>
+              <option value="बुटवल / मणिग्राम / तिलोत्तमा / भैरहवा डेलिभरी">बुटवल / मणिग्राम / तिलोत्तमा / भैरहवा डेलिभरी</option>
+              <option value="नेपालभर कुरियर (NCM / अन्य)">नेपालभर कुरियर (NCM / अन्य)</option>
+            </select>
+            <input id="custAddress" type="text" placeholder="डेलिभरी ठेगाना / टोल" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+            <select id="paymentMethod" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]">
+              <option value="Fonepay / eSewa / Khalti QR">भुक्तानी: Fonepay / eSewa / Khalti QR</option>
+              <option value="नगद (Cash on Delivery / Pickup)">भुक्तानी: नगद (Cash on Delivery / Pickup)</option>
+            </select>
+            <textarea id="custNote" rows="2" placeholder="थप नोट (जस्तै: कपडाको साइज M/L, airtight कोसेली प्याकिङ, आदि)" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)] resize-none"></textarea>
+          </div>
+
+          <!-- Message Preview Toggle -->
+          <details class="rounded-lg bg-[var(--background)] border border-[var(--border)] p-2.5 text-xs">
+            <summary class="cursor-pointer font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]">WhatsApp सन्देश प्रीभ्यू हेर्नुहोस्</summary>
+            <pre id="orderPreviewText" class="mt-2 whitespace-pre-wrap font-mono text-xs text-[var(--foreground)] leading-relaxed"></pre>
+          </details>
+        </div>
+      </div>
+
+      <!-- Cart Footer -->
+      <div id="cartFooter" class="p-4 border-t border-[var(--border)] bg-[var(--background)] space-y-2.5">
+        <div class="flex items-center justify-between text-sm">
+          <span class="text-[var(--muted-foreground)]">अनुमानित जम्मा</span>
+          <span id="cartTotalDisplay" class="font-bold text-[var(--foreground)] tabular-nums">रू ०</span>
+        </div>
+        <p id="cartPriceDisclaimer" class="text-xs text-[var(--muted-foreground)]">
+          डेलिभरी शुल्क र अन्तिम मूल्य पसलबाट पुष्टि गरिनेछ।
+        </p>
+        <button id="sendWhatsAppBtn" type="button" class="w-full py-2.5 px-4 rounded-xl bg-[var(--success)] text-[var(--background)] text-sm font-semibold hover:opacity-90 cursor-pointer transition">
+          WhatsApp मा अर्डर पठाउनुहोस्
+        </button>
+        <div class="flex gap-2">
+          <button id="copyOrderBtn" type="button" class="flex-1 py-2 px-3 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] text-xs font-medium hover:border-[var(--primary)] cursor-pointer transition">
+            मेसेज कपी गर्नुहोस्
+          </button>
+          <button id="clearCartBtn" type="button" class="py-2 px-3 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--error)] text-xs font-medium hover:border-[var(--error)] cursor-pointer transition">
+            खाली गर्नुहोस्
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Owner Settings & Price Editor Modal -->
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-black/55 backdrop-blur-[2px] flex items-center justify-center p-3 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="sheet-enter w-full max-w-2xl max-h-[90vh] flex flex-col rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-2xl overflow-hidden">
+      <div class="p-4 border-b border-[var(--border)] flex items-center justify-between gap-2">
+        <div>
+          <h3 id="settingsTitle" class="text-base font-bold text-[var(--foreground)]">पसल सेटिङ र मूल्य सम्पादन (मालिकका लागि)</h3>
+          <p class="text-xs text-[var(--muted-foreground)]">गरिएका परिवर्तन यो ब्राउजरमा स्वतः सुरक्षित रहन्छन्।</p>
+        </div>
+        <button id="closeSettingsBtn" type="button" class="p-1.5 rounded-lg text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--background)] cursor-pointer">✕</button>
+      </div>
+
+      <!-- Inner Tabs -->
+      <div class="px-4 pt-3 flex gap-2 border-b border-[var(--border)] text-xs">
+        <button type="button" data-stab="general" class="stab-btn px-3 py-2 border-b-2 border-[var(--primary)] font-semibold text-[var(--foreground)] cursor-pointer">सामान्य विवरण</button>
+        <button type="button" data-stab="prices" class="stab-btn px-3 py-2 border-b-2 border-transparent text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer">मूल्य र स्टक</button>
+        <button type="button" data-stab="add" class="stab-btn px-3 py-2 border-b-2 border-transparent text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer">+ नयाँ सामान</button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-4 space-y-4">
+        <!-- General Tab -->
+        <div id="stab-general" class="stab-panel space-y-3">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="block space-y-1 text-xs sm:col-span-2">
+              <span class="text-[var(--muted-foreground)] font-medium">पसलको नाम</span>
+              <input id="cfgName" type="text" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+            </label>
+            <label class="block space-y-1 text-xs">
+              <span class="text-[var(--muted-foreground)] font-medium">फोन (Call) नम्बर</span>
+              <input id="cfgCallPhone" type="text" placeholder="9844786042" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] font-mono focus:outline-none focus:border-[var(--primary)]" />
+            </label>
+            <label class="block space-y-1 text-xs">
+              <span class="text-[var(--muted-foreground)] font-medium">WhatsApp नम्बर</span>
+              <input id="cfgPhone" type="text" placeholder="9847090160" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] font-mono focus:outline-none focus:border-[var(--primary)]" />
+            </label>
+            <label class="block space-y-1 text-xs sm:col-span-2">
+              <span class="text-[var(--muted-foreground)] font-medium">ठेगाना र चिनारी</span>
+              <input id="cfgAddress" type="text" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+            </label>
+            <label class="block space-y-1 text-xs sm:col-span-2">
+              <span class="text-[var(--muted-foreground)] font-medium">पसल खुल्ने समय</span>
+              <input id="cfgHours" type="text" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+            </label>
+          </div>
+          <label class="flex items-center gap-2.5 p-3 rounded-xl bg-[var(--background)] border border-[var(--border)] cursor-pointer text-xs">
+            <input id="cfgShowPrices" type="checkbox" class="accent-[var(--primary)]" />
+            <span>
+              <strong class="text-[var(--foreground)] block">क्याटलगमा मूल्य देखाउनुहोस्</strong>
+              <span class="text-[var(--muted-foreground)]">बन्द गरेमा हरेक सामानमा "मूल्यको लागि सम्पर्क गर्नुहोस्" देखिनेछ।</span>
+            </span>
+          </label>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <button id="exportConfigBtn" type="button" class="px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs font-medium text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer">डेटा ब्याकअप (JSON) कपी</button>
+            <button id="resetAllBtn" type="button" class="px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs font-medium text-[var(--error)] hover:border-[var(--error)] cursor-pointer">सुरुको नमुनामा फर्काउनुहोस्</button>
+          </div>
+        </div>
+
+        <!-- Prices Tab -->
+        <div id="stab-prices" class="stab-panel hidden space-y-2">
+          <p class="text-xs text-[var(--muted-foreground)]">सिधै मूल्य, एकाइ वा स्टक अवस्था बदल्नुहोस् र तल <strong>सुरक्षित गर्नुहोस्</strong> थिच्नुहोस्।</p>
+          <div id="priceEditorList" class="space-y-2"></div>
+        </div>
+
+        <!-- Add Product Tab -->
+        <div id="stab-add" class="stab-panel hidden space-y-3">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <label class="block space-y-1">
+              <span class="text-[var(--muted-foreground)] font-medium">सामानको नाम *</span>
+              <input id="newProdName" type="text" placeholder="जस्तै: जौको कोसेली प्याक" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+            </label>
+            <label class="block space-y-1">
+              <span class="text-[var(--muted-foreground)] font-medium">अंग्रेजी नाम / खोज शब्द</span>
+              <input id="newProdEn" type="text" placeholder="जस्तै: Barley Gift Pack" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+            </label>
+            <label class="block space-y-1">
+              <span class="text-[var(--muted-foreground)] font-medium">श्रेणी</span>
+              <select id="newProdCat" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]">
+                <option value="clothing">हेम्प र अल्लो पहिरन</option>
+                <option value="flour">अन्न, पिठो र सातु</option>
+                <option value="pulses">दाल, गेडागुडी र चामल</option>
+                <option value="traditional">परम्परागत र कोसेली</option>
+                <option value="combo">कम्बो प्याक</option>
+              </select>
+            </label>
+            <div class="grid grid-cols-2 gap-2">
+              <label class="block space-y-1">
+                <span class="text-[var(--muted-foreground)] font-medium">मूल्य (रू)</span>
+                <input id="newProdPrice" type="number" min="0" placeholder="250" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+              </label>
+              <label class="block space-y-1">
+                <span class="text-[var(--muted-foreground)] font-medium">एकाइ</span>
+                <input id="newProdUnit" type="text" placeholder="kg / piece / 500g" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+              </label>
+            </div>
+            <label class="block space-y-1 sm:col-span-2">
+              <span class="text-[var(--muted-foreground)] font-medium">छोटो विवरण</span>
+              <textarea id="newProdDesc" rows="2" placeholder="सामानको गुणस्तर वा उत्पत्तिको जानकारी" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)] resize-none"></textarea>
+            </label>
+          </div>
+          <button id="addProdBtn" type="button" class="px-4 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 cursor-pointer">+ क्याटलगमा थप्नुहोस्</button>
+        </div>
+      </div>
+
+      <div class="p-4 border-t border-[var(--border)] bg-[var(--background)] flex justify-end gap-2">
+        <button id="cancelSettingsBtn" type="button" class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--foreground)] cursor-pointer">बन्द</button>
+        <button id="saveSettingsBtn" type="button" class="px-4 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 cursor-pointer">सुरक्षित गर्नुहोस्</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Info / Digital Usage Guide Modal -->
+  <div id="qrTipsModal" class="hidden fixed inset-0 z-50 bg-black/55 backdrop-blur-[2px] flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="डिजिटल प्रयोग जानकारी">
+    <div class="sheet-enter w-full max-w-md rounded-2xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-3 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-bold text-[var(--foreground)]">यो क्याटलग कसरी प्रयोग गर्ने?</h3>
+        <button id="closeQrTipsBtn" type="button" class="p-1 text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer">✕</button>
+      </div>
+      <ol class="text-xs text-[var(--muted-foreground)] space-y-2 list-decimal list-inside leading-relaxed">
+        <li>माथिको <strong class="text-[var(--foreground)]">पसल सेटिङ</strong> मा गएर आफ्नो वास्तविक WhatsApp नम्बर र मूल्य राख्नुहोस्।</li>
+        <li>यो HTML फाइललाई <strong class="text-[var(--foreground)]">Netlify Drop</strong> वा <strong class="text-[var(--foreground)]">GitHub Pages</strong> मा निःशुल्क अपलोड गरेपछि एउटा स्थायी लिंक बन्छ।</li>
+        <li>त्यो लिंकको <strong class="text-[var(--foreground)]">QR कोड</strong> प्रिन्ट गरेर पसलको काउन्टर र सामानको प्याकेटमा टाँस्नुहोस्।</li>
+        <li>ग्राहकले QR स्क्यान गरेर सामान हेर्छन्, छान्छन् र सिधै तपाईंको WhatsApp मा अर्डर पठाउँछन्!</li>
+      </ol>
+      <div class="pt-1 flex justify-end">
+        <button id="closeQrTipsBtn2" type="button" class="px-3.5 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold cursor-pointer">बुझियो</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-16 sm:bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-xl bg-[var(--foreground)] text-[var(--background)] text-xs font-medium shadow-lg toast-enter whitespace-nowrap max-w-[90vw] truncate"></div>
+
+  <script>
+    const STORAGE_KEY = 'nepali_store_manigram_v4';
+
+    const CATEGORIES = [
+      { id: 'all', label: 'सबै सामान' },
+      { id: 'clothing', label: 'हेम्प–अल्लो पहिरन, झोला र साबुन' },
+      { id: 'flour', label: 'अन्न, पिठो र सातु' },
+      { id: 'pulses', label: 'दाल, गेडागुडी र चामल' },
+      { id: 'traditional', label: 'परम्परागत र मह' },
+      { id: 'combo', label: 'कम्बो प्याक' }
+    ];
+
+    const DEFAULT_CONFIG = {
+      name: 'नेपालका लागि नेपाली स्टोर',
+      address: 'बुद्धपथ, मणिग्राम चोकबाट पूर्व पहिलो देब्रे गल्ली, तिलोत्तमा–५, रुपन्देही',
+      callPhone: '9844786042',
+      phone: '9847090160',
+      hours: 'बिहान ९:०० – बेलुका ६:००',
+      showPrices: true
+    };
+
+    const DEFAULT_PRODUCTS = [
+      // 1. Hemp & Allo (Clothes, Coats, Shoes, Topi, Bags, Socks, Soap)
+      {
+        id: 'hemp-clothes',
+        category: 'clothing',
+        name: 'हेम्प (Hemp) का तयारी कपडा',
+        en: 'Hemp Shirt Kurta Pant Natural Clothing',
+        price: 1200,
+        priceMax: 2200,
+        unit: 'पिस',
+        origin: 'नेपाली प्राकृतिक रेशा',
+        available: true,
+        badge: 'लोकप्रिय',
+        variants: ['सर्ट (साइज अनुसार)', 'कुर्ता', 'प्यान्ट', 'अन्य तयारी कपडा'],
+        desc: 'वातावरणमैत्री र टिकाउ प्राकृतिक हेम्प रेशाबाट बनेका तयारी पहिरन — सर्ट, कुर्ता, प्यान्ट आदि। डिजाइन र साइज अनुसार रू १,२०० देखि रू २,२०० सम्म।',
+        tipHeading: 'हेरचाह र धुने तरिका',
+        tip: 'चिसो वा हल्का मनतातो पानीमा हल्का साबुनले धुनुहोस्। कडा ब्रस र ब्लिच प्रयोग नगर्नुहोस्। छायामा सुकाउँदा रङ र बुनाइ लामो समय टिक्छ।',
+        highlights: ['मूल्य रेन्ज: रू १,२०० – २,२०० (डिजाइन अनुसार)', 'छालाका लागि आरामदायी र हावा चल्ने', 'गर्मीमा शीतल र जाडोमा न्यानो'],
+        icon: 'shirt'
+      },
+      {
+        id: 'hemp-tshirt',
+        category: 'clothing',
+        name: 'हेम्प टिसर्ट',
+        en: 'Hemp T-Shirt Tshirt Casual Wear',
+        price: 750,
+        priceMax: 2200,
+        unit: 'पिस',
+        origin: 'नेपाली प्राकृतिक रेशा',
+        available: true,
+        badge: 'लोकप्रिय',
+        variants: ['साइज: S', 'साइज: M', 'साइज: L', 'साइज: XL'],
+        desc: 'गर्मीमा पसिना सोस्ने, शीतल र टिकाउ हेम्प टिसर्ट। डिजाइन र कपडाको गुणस्तर अनुसार रू ७५० देखि रू २,२०० सम्म।',
+        tipHeading: 'हेरचाह र धुने तरिका',
+        tip: 'चिसो पानीमा हल्का साबुनले धुनुहोस् र छायामा सुकाउनुहोस्।',
+        highlights: ['मूल्य रेन्ज: रू ७५० – २,२०० (डिजाइन अनुसार)', 'दैनिक पहिरन र यात्राका लागि आरामदायी', 'वातावरणमैत्री प्राकृतिक रेशा'],
+        icon: 'shirt'
+      },
+      {
+        id: 'hemp-half-pant',
+        category: 'clothing',
+        name: 'हेम्प हाफ पाइन्ट',
+        en: 'Hemp Half Pant Shorts Casual',
+        price: 750,
+        priceMax: 850,
+        unit: 'पिस',
+        origin: 'नेपाली प्राकृतिक रेशा',
+        available: true,
+        variants: ['मानक (रू 750)', 'प्रिमियम / ठूलो (रू 850)'],
+        variantPrices: {
+          'मानक (रू 750)': 750,
+          'प्रिमियम / ठूलो (रू 850)': 850
+        },
+        desc: 'घर, घुमघाम र गर्मीयामका लागि एकदमै हल्का र आरामदायी हेम्प हाफ पाइन्ट। रू ७५० र रू ८५० का विकल्प उपलब्ध।',
+        tipHeading: 'हेरचाह र धुने तरिका',
+        tip: 'चिसो पानीमा धोएर छायामा सुकाउँदा लामो समय टिक्छ।',
+        highlights: ['रू ७५० / रू ८५० का विकल्प', 'छालाका लागि आरामदायी र हावा चल्ने', 'बलियो सिलाइ र टिकाउ कपडा'],
+        icon: 'shorts'
+      },
+      {
+        id: 'hemp-sendo',
+        category: 'clothing',
+        name: 'हेम्प सेन्डो',
+        en: 'Hemp Sendo Vest Sleeveless Innerwear',
+        price: 450,
+        unit: 'पिस',
+        origin: 'नेपाली प्राकृतिक रेशा',
+        available: true,
+        variants: ['साइज: M', 'साइज: L', 'साइज: XL'],
+        desc: 'पसिना सोस्ने र गर्मीमा शीतल राख्ने शुद्ध हेम्प सेन्डो। प्रति पिस रू ४५०।',
+        tipHeading: 'हेरचाह र धुने तरिका',
+        tip: 'हल्का साबुन र चिसो पानीमा धुनुहोस्। ब्लिच प्रयोग नगर्नुहोस्।',
+        highlights: ['प्रति पिस रू ४५०', 'गर्मीयाम र व्यायामका लागि उत्तम', 'छाला नचिलाउने प्राकृतिक रेशा'],
+        icon: 'shirt'
+      },
+      {
+        id: 'hemp-boxer',
+        category: 'clothing',
+        name: 'हेम्प बक्सर',
+        en: 'Hemp Boxer Shorts Innerwear',
+        price: 400,
+        unit: 'पिस',
+        origin: 'नेपाली प्राकृतिक रेशा',
+        available: true,
+        variants: ['साइज: M', 'साइज: L', 'साइज: XL'],
+        desc: 'दैनिक आराम र छालाको स्वास्थ्यका लागि प्राकृतिक हेम्प बक्सर। प्रति पिस रू ४००।',
+        tipHeading: 'हेरचाह र धुने तरिका',
+        tip: 'सामान्य चिसो पानीमा हल्का साबुनले धोएर सुकाउनुहोस्।',
+        highlights: ['प्रति पिस रू ४००', 'हावा चल्ने र पसिना सोस्ने', 'नरम र टिकाउ पहिरन'],
+        icon: 'shorts'
+      },
+      {
+        id: 'allo-coat',
+        category: 'clothing',
+        name: 'हेम्प / अल्लो कोट र ज्वारी कोट',
+        en: 'Allo Hemp Coat Jwari Coat Waistcoat Traditional',
+        price: 4000,
+        priceMax: 7000,
+        unit: 'पिस',
+        origin: 'पहाडी हातबुना अल्लो/हेम्प',
+        available: true,
+        badge: 'विशेष',
+        variants: ['ज्वारी कोट', 'कोट'],
+        variantPrices: {
+          'ज्वारी कोट': 4000,
+          'कोट': 7000
+        },
+        desc: 'नेपालको मौलिक पहिचान झल्काउने प्रिमियम हातबुना कोट (रू ७,०००) र ज्वारी कोट (रू ४,०००)। औपचारिक र सांस्कृतिक कार्यक्रमका लागि उत्तम।',
+        tipHeading: 'हेरचाह र धुने तरिका',
+        tip: 'सकेसम्म ड्राई क्लिन वा हातले हल्का मिचेर धुनुहोस्। आइरन गर्दा उल्टो पारेर मध्यम तापक्रममा गर्नुहोस्।',
+        highlights: ['ज्वारी कोट: रू ४,००० · कोट: रू ७,०००', 'मौलिक नेपाली शिल्प र प्रिमियम फिनिसिङ', 'साइज र डिजाइनको उपलब्धता WhatsApp मा पुष्टि हुने'],
+        icon: 'coat'
+      },
+      {
+        id: 'hemp-allo-shoes',
+        category: 'clothing',
+        name: 'हेम्प र अल्लोका जुत्ता',
+        en: 'Hemp Allo Shoes Footwear Nepali',
+        price: 2800,
+        priceMax: 3200,
+        unit: 'जोडी',
+        origin: 'नेपाली हस्तनिर्मित जुत्ता',
+        available: true,
+        badge: 'टिकाउ',
+        variants: ['साइज: 39', 'साइज: 40', 'साइज: 41', 'साइज: 42', 'साइज: 43'],
+        desc: 'प्राकृतिक हेम्प र अल्लोको कपडाबाट बनेका हल्का, आरामदायी र खुट्टामा पसिना नगन्हाउने तयारी जुत्ता। डिजाइन अनुसार रू २,८०० देखि रू ३,२०० सम्म।',
+        tipHeading: 'हेरचाह गर्ने तरिका',
+        tip: 'हल्का ब्रस र मनतातो पानीले सफा गरेर छायामा सुकाउनुहोस्। वासिङ मेसिनमा नराख्नुहोस्।',
+        highlights: ['मूल्य रेन्ज: रू २,८०० – ३,२०० (डिजाइन अनुसार)', 'खुट्टामा हावा चल्ने र एकदमै हल्का', 'नेपाली हातले बनाएको बलियो सोल'],
+        icon: 'shoe'
+      },
+      {
+        id: 'hemp-allo-topi',
+        category: 'clothing',
+        name: 'हेम्प र अल्लोको टोपी / क्याप / ह्याट',
+        en: 'Hemp Allo Cap Hat Topi Nepali',
+        price: 350,
+        priceMax: 600,
+        unit: 'पिस',
+        origin: 'नेपाली हस्तकला',
+        available: true,
+        variants: ['टोपी', 'क्याप (Cap)', 'ह्याट (Hat)'],
+        desc: 'गर्मी र घामबाट बचाउने आकर्षक हेम्प तथा अल्लोका टोपी, क्याप र ह्याट। डिजाइन अनुसार रू ३५० देखि रू ६०० सम्म।',
+        tipHeading: 'हेरचाह गर्ने तरिका',
+        tip: 'हल्का हातले धोएर आकार नबिग्रने गरी छायामा सुकाउनुहोस्।',
+        highlights: ['मूल्य रेन्ज: रू ३५० – ६००', 'उपहार र कोसेलीका लागि उत्कृष्ट', 'प्राकृतिक र स्टाइलिश लुक्स'],
+        icon: 'cap'
+      },
+      {
+        id: 'hemp-allo-bags',
+        category: 'clothing',
+        name: 'हेम्प र अल्लोका झोलाहरू',
+        en: 'Hemp Allo Bag Side Bag Tote Small Backpack',
+        price: 300,
+        priceMax: 600,
+        unit: 'पिस',
+        origin: 'नेपाली हस्तनिर्मित झोला',
+        available: true,
+        badge: 'धेरै माग',
+        variants: ['साइड ब्याग (Side Bag)', 'टोट / सपिङ झोला', 'सानो ब्याग'],
+        desc: 'दैनिक प्रयोग, बजार र यात्राका लागि बलियो र वातावरणमैत्री हेम्प तथा अल्लोका झोलाहरू। डिजाइन र साइज अनुसार रू ३०० देखि रू ६०० सम्म।',
+        tipHeading: 'हेरचाह गर्ने तरिका',
+        tip: 'भिजेको कपडाले पुछेर वा हल्का साबुनपानीले हातले धोएर छायामा सुकाउनुहोस्।',
+        highlights: ['मूल्य रेन्ज: रू ३०० – ६००', 'प्लास्टिकको सट्टा वातावरणमैत्री विकल्प', 'बलियो सिलाइ र आकर्षक नेपाली डिजाइन'],
+        icon: 'bag'
+      },
+      {
+        id: 'hemp-school-bag',
+        category: 'clothing',
+        name: 'हेम्प / अल्लो स्कुल ब्याग',
+        en: 'Hemp Allo School Bag Backpack Heavy Duty',
+        price: 700,
+        priceMax: 900,
+        unit: 'पिस',
+        origin: 'नेपाली हस्तनिर्मित ब्याकप्याक',
+        available: true,
+        badge: 'बलियो',
+        variants: ['मानक साइज (रू 700)', 'ठूलो / प्रिमियम (रू 900)'],
+        variantPrices: {
+          'मानक साइज (रू 700)': 700,
+          'ठूलो / प्रिमियम (रू 900)': 900
+        },
+        desc: 'स्कुल, कलेज र यात्राका लागि अत्यन्त बलियो र धेरै किताब अट्ने हेम्प/अल्लो स्कुल ब्याग। रू ७०० र रू ९०० का विकल्प उपलब्ध।',
+        tipHeading: 'हेरचाह गर्ने तरिका',
+        tip: 'चेन र सिलाइ लामो समय टिकाउन हल्का हातले सफा गरी छायामा सुकाउनुहोस्।',
+        highlights: ['रू ७०० / रू ९०० का २ विकल्प', 'लामो समय टिक्ने बलियो कपडा', 'विद्यार्थी र यात्री दुवैका लागि उत्तम'],
+        icon: 'bag'
+      },
+      {
+        id: 'hemp-socks',
+        category: 'clothing',
+        name: 'हेम्प मोजा',
+        en: 'Hemp Socks Moja Breathable',
+        price: 200,
+        unit: 'पिस',
+        origin: 'नेपाली प्राकृतिक रेशा',
+        available: true,
+        variants: [],
+        desc: 'खुट्टामा पसिना सोस्ने, दुर्गन्ध कम गर्ने र आरामदायी प्राकृतिक मोजा। प्रति पिस रू २००।',
+        tipHeading: 'हेरचाह गर्ने तरिका',
+        tip: 'सामान्य चिसो पानी र हल्का साबुनले धोएर सुकाउनुहोस्।',
+        highlights: ['प्राकृतिक रूपमा हावा चल्ने र नरम', 'जाडो र गर्मी दुवै मौसममा उपयुक्त', 'प्रति पिस रू २००'],
+        icon: 'socks'
+      },
+      {
+        id: 'hemp-soap',
+        category: 'clothing',
+        name: 'हेम्प साबुन',
+        en: 'Hemp Soap Natural Organic Skincare',
+        price: 200,
+        unit: 'प्याक',
+        origin: 'प्राकृतिक हेम्प तेलयुक्त साबुन',
+        available: true,
+        badge: 'बचत प्याक',
+        variants: ['१ पिस', '३ पिस प्याक', '६ पिस प्याक'],
+        variantPrices: {
+          '१ पिस': 200,
+          '३ पिस प्याक': 500,
+          '६ पिस प्याक': 1000
+        },
+        priceSubnote: '१ पिस रू २०० · ३ पिस रू ५०० · ६ पिस रू १,०००',
+        desc: 'छाला नरम र स्वस्थ राख्न उपयोगी प्राकृतिक हेम्प साबुन। थोक/बचत प्याकमा किन्दा अझै सस्तो पर्छ!',
+        tipHeading: 'प्रयोग गर्ने तरिका',
+        tip: 'नियमित अनुहार र शरीर धुँदा प्रयोग गर्नुहोस्। प्रयोगपछि पानी नअडिने सुख्खा साबुनदानीमा राख्नुहोस्।',
+        highlights: ['१ पिस: रू २०० · ३ पिस: रू ५०० · ६ पिस: रू १,०००', 'रसायनरहित प्राकृतिक हेरचाह', 'उपहारका लागि राम्रो विकल्प'],
+        icon: 'soap'
+      },
+
+      // 2. Grains, Flours & Sattu
+      {
+        id: 'kodo-pitho',
+        category: 'flour',
+        name: 'कोदोको पिठो',
+        en: 'Kodo Finger Millet Flour',
+        price: 165,
+        unit: 'केजी',
+        origin: 'गाउँघरको रैथाने कोदो',
+        available: true,
+        badge: 'स्वास्थ्यवर्द्धक',
+        variants: [],
+        desc: 'शुद्ध र मिसावटरहित रैथाने कोदो पिसेर तयार पारिएको पौष्टिक पिठो। ढिँडो, रोटी र प्यानकेकका लागि उत्तम।',
+        tipHeading: 'पकाउने सरल तरिका',
+        tip: 'ढिँडो बनाउँदा उम्लिरहेको पानीमा थोरै–थोरै पिठो छर्केर पन्यु वा डाडुले राम्ररी घोट्नुहोस्। बाँको गुन्द्रुक र अचारसँग खाँदा अत्यन्त स्वादिलो हुन्छ।',
+        highlights: ['क्याल्सियम, आइरन र फाइबरले भरिपूर्ण', 'रगतमा सुगर नियन्त्रणमा सहयोगी', 'कुनै केमिकल वा रङ नमिसाइएको'],
+        icon: 'grain'
+      },
+      {
+        id: 'fapar-pitho',
+        category: 'flour',
+        name: 'फापरको पिठो',
+        en: 'Fapar Buckwheat Flour',
+        price: 270,
+        unit: 'केजी',
+        origin: 'हिमाली/पहाडी फापर',
+        available: true,
+        badge: 'डाइट विशेष',
+        variants: [],
+        desc: 'ग्लुटेन-फ्री र उच्च पोषणयुक्त फापरको शुद्ध पिठो। स्वास्थ्य सचेत र मधुमेह भएका व्यक्तिहरूको रोजाइ।',
+        tipHeading: 'पकाउने सरल तरिका',
+        tip: 'फापरको रोटी, छिल्ला (प्यानकेक) वा ढिँडो बनाउन सकिन्छ। हल्का मनतातो पानीले मुछ्दा रोटी नरम बन्छ।',
+        highlights: ['प्राकृतिक रूपमा ग्लुटेन-फ्री', 'मुटु र पाचन प्रणालीका लागि लाभदायक', 'तौल सन्तुलनमा सहयोगी'],
+        icon: 'grain'
+      },
+      {
+        id: 'makai-aato',
+        category: 'flour',
+        name: 'मकैको आटो',
+        en: 'Makai Aato Corn Maize Flour Grits',
+        price: 140,
+        unit: 'केजी',
+        origin: 'स्थानीय अर्ग्यानिक मकै',
+        available: true,
+        variants: [],
+        desc: 'ताजा स्थानीय मकैको सुगन्धित आटो। मकैको ढिँडो, च्याँख्ला भात, रोटी र पुवा बनाउनका लागि एकदमै स्वादिलो।',
+        tipHeading: 'पकाउने सरल तरिका',
+        tip: 'तातो पानीमा ढिँडो वा रोटी बनाएर शुद्ध घ्यू र गुन्द्रुकसँग पस्कनुहोस्।',
+        highlights: ['ऊर्जा र फाइबरको राम्रो स्रोत', 'ताजा पिसिएको प्राकृतिक स्वाद', 'दैनिक खाजा र खानाका लागि उपयुक्त'],
+        icon: 'grain'
+      },
+      {
+        id: 'chamal-pitho',
+        category: 'flour',
+        name: 'चामलको पिठो',
+        en: 'Chamal Rice Flour',
+        price: 110,
+        unit: 'केजी',
+        origin: 'नेपाली स्थानीय धान',
+        available: true,
+        variants: [],
+        desc: 'सेलरोटी, चाम्रे रोटी, योमरी र अन्य परम्परागत परिकारका लागि सफा र मसिनो चामलको पिठो।',
+        tipHeading: 'प्रयोगको तरिका',
+        tip: 'चाडपर्वमा सेलरोटी, अर्स, वा चामलको बाफिलो रोटी बनाउन थोरै घ्यू/केरा र चिनी/सक्खर मिसाएर प्रयोग गर्नुहोस्।',
+        highlights: ['सफा र मसिनो पिसाइएको', 'चाडपर्व र दैनिक परिकारका लागि', 'बिना मिसावट शुद्ध चामल'],
+        icon: 'grain'
+      },
+      {
+        id: 'jau-pitho',
+        category: 'flour',
+        name: 'जौको पिठो',
+        en: 'Jau Barley Flour',
+        price: 180,
+        unit: 'केजी',
+        origin: 'पहाडी शुद्ध जौ',
+        available: true,
+        variants: [],
+        desc: 'कोलेस्टेरोल र पाचनका लागि उत्कृष्ट मानिने शुद्ध जौको पिठो। रोटी वा गहुँको पिठोमा मिसाएर खान मिल्छ।',
+        tipHeading: 'प्रयोगको तरिका',
+        tip: 'एक्लै रोटी बनाउन वा गहुँ/कोदोको पिठोसँग ५०–५० मिसाएर दैनिक रोटी बनाउँदा स्वादिलो र हल्का हुन्छ।',
+        highlights: ['उच्च फाइबरयुक्त, पेट हल्का राख्ने', 'मधुमेह र कोलेस्टेरोलका लागि उपयोगी', 'परम्परागत सात्विक आहार'],
+        icon: 'grain'
+      },
+      {
+        id: 'jau-sattu',
+        category: 'flour',
+        name: 'जौको सातु',
+        en: 'Jau Barley Sattu Powder 400g',
+        price: 150,
+        unit: '४०० ग्राम',
+        origin: 'घरमै भुटेर पिसिएको',
+        available: true,
+        badge: 'ताजा प्याक',
+        variants: [],
+        desc: 'राम्ररी छानेर भुटिएको शुद्ध जौको सातु (४०० ग्राम प्याक)। गर्मीमा शरीर शीतल राख्न र तुरुन्त ऊर्जा दिन अत्यन्त उपयोगी।',
+        tipHeading: 'खाने तरिका',
+        tip: 'चिसो पानी वा दूधमा २–३ चम्चा सातु, थोरै कागती, नुन/जिरा वा मह/चिनी मिसाएर पिउन सकिन्छ।',
+        highlights: ['तुरुन्त तयार हुने पौष्टिक खाजा (४०० ग्राम)', 'शरीरलाई शीतलता र ऊर्जा दिने', 'बालबालिका र वृद्धवृद्धा सबैका लागि उपयुक्त'],
+        icon: 'sattu'
+      },
+      {
+        id: 'chana-sattu',
+        category: 'flour',
+        name: 'चनाको सातु',
+        en: 'Chana Gram Sattu Protein Powder 400g',
+        price: 150,
+        unit: '४०० ग्राम',
+        origin: 'शुद्ध भुटिएको चना',
+        available: true,
+        badge: 'प्रोटिनयुक्त',
+        variants: [],
+        desc: 'उच्च वनस्पति प्रोटिनले भरिपूर्ण शुद्ध चनाको सातु (४०० ग्राम प्याक)। जिम जाने, यात्री र व्यस्त परिवारका लागि प्राकृतिक शक्तिवर्द्धक खाजा।',
+        tipHeading: 'खाने तरिका',
+        tip: 'पानीमा चनाको सातु, प्याज, हरियो खुर्सानी, कागती, भुटेको जिरा र कालो नुन मिसाएर सर्वत वा लिट्टी बनाएर खानुहोस्।',
+        highlights: ['प्राकृतिक प्रोटिनको उत्कृष्ट स्रोत (४०० ग्राम)', 'गर्मीयामको सर्वोत्तम पेय र खाजा', 'कुनै कृत्रिम प्रिजर्भेटिभ नभएको'],
+        icon: 'sattu'
+      },
+
+      // 3. Pulses & Rice
+      {
+        id: 'jumla-dal',
+        category: 'pulses',
+        name: 'जुम्लाको दाल',
+        en: 'Jumla Dal Organic Beans Simi',
+        price: 340,
+        unit: 'केजी',
+        origin: 'जुम्ला (हिमाली क्षेत्र)',
+        available: true,
+        badge: 'प्रसिद्ध',
+        variants: [],
+        desc: 'जुम्लाको चिसो हावापानी र अर्ग्यानिक माटोमा फलेको स्वादिलो र गाढा रस आउने मौलिक दाल।',
+        tipHeading: 'पकाउने तरिका',
+        tip: 'पकाउनुअघि २–३ घण्टा भिजाएर प्रेसर कुकरमा थोरै नुन, बेसार र जिरा–लसुनको झान्को दिँदा अद्वितीय स्वाद आउँछ।',
+        highlights: ['हिमाली अर्ग्यानिक उत्पादन', 'सजिलै पाक्ने र बाक्लो रस आउने', 'उच्च प्रोटिन र मिनरल'],
+        icon: 'beans'
+      },
+      {
+        id: 'rajma',
+        category: 'pulses',
+        name: 'राजमा',
+        en: 'Rajma Kidney Beans',
+        price: 320,
+        unit: 'केजी',
+        origin: 'पहाडी स्थानीय राजमा',
+        available: true,
+        variants: [],
+        desc: 'स्वच्छ र समान दाना भएको स्थानीय राजमा। भात वा रोटीसँग मिठो र पौष्टिक तरकारी/दाल बन्छ।',
+        tipHeading: 'पकाउने तरिका',
+        tip: 'राति पानीमा भिजाएर बिहान अदुवा–लसुन र गोलभेडाको ग्रेभीमा पकाउँदा निकै नरम र स्वादिलो हुन्छ।',
+        highlights: ['प्रोटिन र आइरनले भरिपूर्ण', 'सफा गरी छानिएको शुद्ध दाना', 'परिवारका सबै सदस्यले रुचाउने'],
+        icon: 'beans'
+      },
+      {
+        id: 'seto-bodi',
+        category: 'pulses',
+        name: 'सेतो बोडी',
+        en: 'Seto Bodi White Black-eyed Beans',
+        price: 240,
+        unit: 'केजी',
+        origin: 'नेपाली गाउँघरको बोडी',
+        available: true,
+        variants: [],
+        desc: 'दाल, अचार, र तरकारीका लागि ताजा र छिटो पाक्ने शुद्ध सेतो बोडी।',
+        tipHeading: 'पकाउने तरिका',
+        tip: 'भुटेर अचार बनाउन वा आलु र तामा/गुन्द्रुकसँग मिसाएर परम्परागत तरकारी पकाउन सकिन्छ।',
+        highlights: ['हल्का र सजिलै पच्ने गेडागुडी', 'चाडपर्व र दैनिक भान्साका लागि', 'प्राकृतिक रूपमा सुकाइएको'],
+        icon: 'beans'
+      },
+      {
+        id: 'gahat-dal',
+        category: 'pulses',
+        name: 'गहतको दाल',
+        en: 'Gahat Dal Horse Gram',
+        price: 220,
+        unit: 'केजी',
+        origin: 'पहाडी शुद्ध गहत',
+        available: true,
+        variants: [],
+        desc: 'जाडोमा शरीर तताउने र परम्परागत रूपमा पथरी तथा पिसाबसम्बन्धी स्वास्थ्यका लागि प्रसिद्ध गहतको दाल।',
+        tipHeading: 'पकाउने तरिका',
+        tip: 'केही घण्टा भिजाएर पकाउनुहोस् र लसुन–अदुवा–जिम्बुले झान्नुहोस्। जाडो मौसममा झोल बनाएर खाँदा अत्यन्त लाभदायक हुन्छ।',
+        highlights: ['औषधीय गुणयुक्त रैथाने दाल', 'जाडोयामको विशेष परम्परागत आहार', 'उच्च आइरन र एन्टिअक्सिडेन्ट'],
+        icon: 'beans'
+      },
+      {
+        id: 'anadi-chamal',
+        category: 'pulses',
+        name: 'अनदी चामल',
+        en: 'Anadi Chamal Sticky Glutinous Rice',
+        price: 210,
+        unit: 'केजी',
+        origin: 'नेपाली रैथाने अनदी धान',
+        available: true,
+        badge: 'मौलिक',
+        variants: [],
+        desc: 'लट्टे (चाम्रे), खिर र पुवाका लागि प्रख्यात लसलसे र सुगन्धित रैथाने अनदी चामल।',
+        tipHeading: 'पकाउने तरिका',
+        tip: 'भिजाएर घ्यू, चिनी/सक्खर, अलैंची र काजु/बदाम हाली लट्टे बनाउनुहोस्। सुत्केरी र चाडपर्वका लागि विशेष परिकार हो।',
+        highlights: ['नरम, लसलसे र मीठो बास्नादार', 'लट्टे र चाम्रेका लागि सर्वश्रेष्ठ', 'दुर्लभ नेपाली रैथाने जात'],
+        icon: 'rice'
+      },
+      {
+        id: 'taichin-chamal',
+        category: 'pulses',
+        name: 'टाइचिन चामल',
+        en: 'Taichin Chamal Short Grain Rice',
+        price: 220,
+        unit: 'केजी',
+        origin: 'नेपाली स्थानीय उत्पादन',
+        available: true,
+        variants: [],
+        desc: 'नरम, हल्का मीठो र बास्नादार टाइचिन चामल। दैनिक भात, चिउरा र खिरका लागि उत्तम।',
+        tipHeading: 'पकाउने तरिका',
+        tip: 'साधारण चामलभन्दा अलिक कम पानी राखेर पकाउँदा दाना छट्टै र नरम पाक्छ।',
+        highlights: ['सजिलै पच्ने र स्वादिलो', 'खिर, भात र पुलावमा उपयुक्त', 'ताजा कुटिएको सफा चामल'],
+        icon: 'rice'
+      },
+
+      // 4. Traditional Foods & Honey
+      {
+        id: 'bhaango',
+        category: 'traditional',
+        name: 'भाँगो (खाद्य गेडा)',
+        en: 'Bhaango Hemp Seeds Achar 500g',
+        price: 275,
+        unit: '५०० ग्राम',
+        origin: 'पहाडी अर्ग्यानिक उत्पादन',
+        available: true,
+        variants: [],
+        desc: 'नेपाली भान्साको लोकप्रिय स्वादिलो अचार बनाउने शुद्ध भाँगोका गेडा (५०० ग्राम प्याक)। ओमेगा-३ र स्वस्थ फ्याटले भरिपूर्ण।',
+        tipHeading: 'अचार बनाउने तरिका',
+        tip: 'भाँगोलाई हल्का पड्किने गरी भुटेर सिलौटा वा मिक्सरमा गोलभेडा/अमला, हरियो खुर्सानी, लसुन, धनियाँ र नुनसँग पिस्नुहोस्।',
+        highlights: ['मौलिक नेपाली अचारको मुख्य सामग्री', 'उच्च ओमेगा-३ फ्याटी एसिड र प्रोटिन', 'राम्ररी केलाएर सफा गरिएको'],
+        icon: 'seed'
+      },
+      {
+        id: 'banko-gundruk',
+        category: 'traditional',
+        name: 'बाँको गुन्द्रुक',
+        en: 'Banko Gundruk Fermented Greens 50g',
+        price: 200,
+        unit: '५० ग्राम',
+        origin: 'पहाडी शुद्ध बाँको गुन्द्रुक',
+        available: true,
+        badge: 'विशेष कोसेली',
+        variants: [],
+        desc: 'दुर्लभ र अत्यन्त स्वादिलो पहाडी बाँको गुन्द्रुक (५० ग्राम प्याक)। विदेश कोसेली र विशेष खानाका लागि उत्कृष्ट।',
+        tipHeading: 'झोल र अचार बनाउने तरिका',
+        tip: 'तातो पानीमा १० मिनेट भिजाएर निचोर्नुहोस्। भटमास/आलुसँग झोल बनाउनुहोस्, अथवा प्याज, गोलभेडा, कागती र तोरीको तेलमा साँध्नुहोस्।',
+        highlights: ['अद्वितीय स्वादयुक्त मौलिक बाँको गुन्द्रुक', 'विदेश पठाउन मिल्ने सफा प्याकिङ', 'धुलो–माटो रहित शुद्ध उत्पादन'],
+        icon: 'leaf'
+      },
+      {
+        id: 'chiuri-honey',
+        category: 'traditional',
+        name: 'शुद्ध चिउरी मह',
+        en: 'Pure Chiuri Honey Maha 1kg',
+        price: 1000,
+        unit: 'केजी',
+        origin: 'प्राकृतिक चिउरी मह',
+        available: true,
+        badge: '१००% शुद्ध',
+        variants: [],
+        desc: 'चिनी वा रसायन नमिसाइएको शुद्ध, गाढा र औषधीय गुणयुक्त चिउरीको मह (प्रति केजी रू १,०००)।',
+        tipHeading: 'प्रयोगको तरिका',
+        tip: 'बिहान मनतातो पानी र कागतीसँग, सातुमा, अथवा रुघाखोकीमा अदुवाको रससँग खानुहोस्।',
+        highlights: ['कच्चा र अनप्रोसेस्ड चिउरी मह', 'जाडो र रोग प्रतिरोधी क्षमताको लागि उत्तम', 'लीक-प्रूफ सफा जारमा उपलब्ध'],
+        icon: 'honey'
+      },
+      {
+        id: 'tori-honey',
+        category: 'traditional',
+        name: 'शुद्ध तोरी मह',
+        en: 'Pure Tori Mustard Honey Maha 1kg',
+        price: 900,
+        unit: 'केजी',
+        origin: 'स्थानीय तोरीबारीको शुद्ध मह',
+        available: true,
+        badge: 'ताजा',
+        variants: [],
+        desc: 'तोरीको फूलबाट संकलित शुद्ध, स्वादिलो र ऊर्जावान नेपाली तोरी मह (प्रति केजी रू ९००)।',
+        tipHeading: 'प्रयोगको तरिका',
+        tip: 'तातो दूध, रोटी, सातु वा बिहानको मनतातो पानीसँग नियमित सेवन गर्न सकिन्छ।',
+        highlights: ['प्राकृतिक तोरीको फूलको सुगन्ध', 'बालबालिका र परिवार सबैका लागि उपयोगी', 'कुनै मिसावट नभएको शुद्ध मह'],
+        icon: 'honey'
+      },
+      {
+        id: 'silaam',
+        category: 'traditional',
+        name: 'सिलाम',
+        en: 'Silaam Perilla Seeds Achar 500g',
+        price: 450,
+        unit: '५०० ग्राम',
+        origin: 'पहाडी अर्ग्यानिक सिलाम',
+        available: true,
+        variants: [],
+        desc: 'सुगन्धित र पौष्टिक पहाडी सिलाम। अचार, लड्डु र रोटीमा प्रयोग गर्दा खानाको स्वाद दोब्बर बढाउँछ।',
+        tipHeading: 'प्रयोगको तरिका',
+        tip: 'सिलामलाई हल्का भुटेर टिमुर, लसुन, नुन र खुर्सानीसँग छोप/अचार बनाउनुहोस् वा मकैको रोटीसँग खानुहोस्।',
+        highlights: ['ओमेगा-३ युक्त पौष्टिक दाना', 'अचार र छोपको लागि मीठो बास्ना', 'साफ गरी प्याक गरिएको'],
+        icon: 'seed'
+      },
+
+      // 5. Combo Packs (calculated transparently from real prices!)
+      {
+        id: 'diet-combo',
+        category: 'combo',
+        name: 'स्वास्थ्य र डाइट कम्बो प्याक',
+        en: 'Health Diet Combo Pack Millet Buckwheat Barley Sattu',
+        price: 765,
+        unit: 'प्याक',
+        origin: 'नेपालका लागि नेपाली विशेष',
+        available: true,
+        badge: 'कम्बो',
+        variants: ['जौको सातुसहित (रू 765)', 'चनाको सातुसहित (रू 765)'],
+        desc: 'कोदोको पिठो (१ केजी · रू १६५) + फापरको पिठो (१ केजी · रू २७०) + जौको पिठो (१ केजी · रू १८०) + जौ/चनाको सातु (४०० ग्राम · रू १५०)।',
+        tipHeading: 'कम्बोमा के–के पर्छ?',
+        tip: 'कुल मूल्य = १६५ + २७० + १८० + १५० = रू ७६५। आवश्यकता अनुसार आधा–आधा केजी पनि मिलाएर लिन सकिन्छ।',
+        highlights: ['सुगर र तौल नियन्त्रणमा सहयोगी आहार', 'अलग–अलग तौल मिलाएर लिन मिल्ने', 'परिवारको स्वस्थ भान्साको लागि'],
+        icon: 'box'
+      },
+      {
+        id: 'koseli-combo',
+        category: 'combo',
+        name: 'विदेश कोसेली प्याक',
+        en: 'Koseli Gift Box Pack Abroad Banko Gundruk Honey Sattu Bhaango Silaam',
+        price: 2075,
+        unit: 'बक्स',
+        origin: 'यात्रा-अनुकूल airtight प्याकिङ',
+        available: true,
+        badge: 'विदेश विशेष',
+        variants: ['चिउरी महसहित (रू 2,075)', 'तोरी महसहित (रू 1,975)'],
+        variantPrices: {
+          'चिउरी महसहित (रू 2,075)': 2075,
+          'तोरी महसहित (रू 1,975)': 1975
+        },
+        desc: 'बाँको गुन्द्रुक (५०g) + भाँगो (५००g) + सिलाम (५००g) + सातु (४००g) + शुद्ध मह (१ केजी) — विदेश जाने लगेजका लागि सफा प्याकिङ।',
+        tipHeading: 'यात्राको लागि विशेष सुविधा',
+        tip: 'सबै सामग्री हावा नछिर्ने (airtight) र बास्ना नचुहिने प्याकिङमा दिइनेछ। तपाईंले चाहे अनुसार सामान घटाउन वा थप्न सकिन्छ।',
+        highlights: ['गौतमबुद्ध विमानस्थल/विदेश जानेका लागि उत्तम', 'नेपालको असली स्वाद एकै बक्समा', 'सिलाम/मह/गुन्द्रुकको तौल इच्छा अनुसार'],
+        icon: 'gift'
+      }
+    ];
+
+    // Load / Save State
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return {
+            config: { ...DEFAULT_CONFIG, ...(parsed.config || {}) },
+            products: Array.isArray(parsed.products) && parsed.products.length ? parsed.products : structuredClone(DEFAULT_PRODUCTS),
+            cart: Array.isArray(parsed.cart) ? parsed.cart : []
+          };
+        }
+      } catch (e) {}
+      return {
+        config: { ...DEFAULT_CONFIG },
+        products: structuredClone(DEFAULT_PRODUCTS),
+        cart: []
+      };
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          config: state.config,
+          products: state.products,
+          cart: state.cart
+        }));
+      } catch (e) {}
+    }
+
+    let state = loadState();
+    let activeCategory = 'all';
+    let searchQuery = '';
+    let onlyAvailable = false;
+    let activeDetailProductId = null;
+
+    // Helpers
+    const nepaliDigits = ['०','१','२','३','४','५','६','७','८','९'];
+    function toNe(num) {
+      return String(num).replace(/\d/g, d => nepaliDigits[Number(d)]);
+    }
+    function formatRs(n) {
+      return 'रू ' + Number(n || 0).toLocaleString('en-IN');
+    }
+    // Pricing helpers (supports fixed, range, and per-variant pricing)
+    function getItemPrice(product, variant = '') {
+      if (!product) return 0;
+      if (variant && product.variantPrices && Object.prototype.hasOwnProperty.call(product.variantPrices, variant)) {
+        return Number(product.variantPrices[variant] || 0);
+      }
+      return Number(product.price || 0);
+    }
+    function isRangeProduct(product) {
+      return Boolean(product && product.priceMax && Number(product.priceMax) > Number(product.price || 0) && !product.variantPrices);
+    }
+    function formatProductPrice(product) {
+      if (!product) return '';
+      if (product.priceMax && Number(product.priceMax) > Number(product.price || 0)) {
+        return `रू ${Number(product.price || 0).toLocaleString('en-IN')} – ${Number(product.priceMax).toLocaleString('en-IN')}`;
+      }
+      return formatRs(product.price);
+    }
+
+    function getCategoryLabel(id) {
+      const found = CATEGORIES.find(c => c.id === id);
+      return found ? found.label : '';
+    }
+    function normalizePhoneForWa(raw) {
+      const digits = String(raw || '').replace(/\D/g, '');
+      if (!digits) return '';
+      if (digits.startsWith('977') && digits.length >= 12) return digits;
+      if (digits.length === 10 && digits.startsWith('9')) return '977' + digits;
+      return digits;
+    }
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    // Minimal organic SVG icons using theme tokens
+    function getProductSvg(icon) {
+      const map = {
+        shirt: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6 L7 10 L4 15 L9 17 L11 14 V30 H25 V14 L27 17 L32 15 L29 10 L24 6 Q18 10 12 6 Z" fill="var(--primary)" fill-opacity="0.1"/></svg>`,
+        coat: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 6 L6 10 L4 22 L9 23 L10 15 V30 H26 V15 L27 23 L32 22 L30 10 L25 6 L18 13 L11 6 Z" fill="var(--primary)" fill-opacity="0.1"/><line x1="18" y1="13" x2="18" y2="30"/><circle cx="15" cy="20" r="0.8" fill="var(--primary)"/><circle cx="15" cy="25" r="0.8" fill="var(--primary)"/></svg>`,
+        shoe: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24 V14 L12 12 L17 18 L27 19 Q31 20 31 24 V26 H6 Z" fill="var(--primary)" fill-opacity="0.12"/><line x1="6" y1="23" x2="31" y2="23"/><line x1="14" y1="15" x2="16" y2="13"/><line x1="17" y1="18" x2="19" y2="16"/></svg>`,
+        cap: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21 C7 13 12 9 18 9 C24 9 29 13 29 21 Z" fill="var(--primary)" fill-opacity="0.14"/><path d="M5 21 H31 L29 25 H7 Z"/><line x1="18" y1="9" x2="18" y2="21"/></svg>`,
+        shorts: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9 H27 L30 25 H20 L18 17 L16 25 H6 Z" fill="var(--primary)" fill-opacity="0.12"/><line x1="9" y1="13" x2="27" y2="13"/></svg>`,
+        socks: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 6 H22 V19 C22 21 25 22 26 24 C27.5 27 25 30 21 30 C16.5 30 13 27 13 22 Z" fill="var(--primary)" fill-opacity="0.14"/><line x1="13" y1="10" x2="22" y2="10"/></svg>`,
+        soap: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="14" width="24" height="14" rx="5" fill="var(--primary)" fill-opacity="0.14"/><path d="M12 21 H24"/><circle cx="13" cy="9" r="2.2" fill="var(--primary)" fill-opacity="0.2"/><circle cx="20" cy="7" r="1.5" fill="var(--primary)" fill-opacity="0.2"/><circle cx="25" cy="10" r="1.8" fill="var(--primary)" fill-opacity="0.2"/></svg>`,
+        bag: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="20" height="18" rx="3" fill="var(--primary)" fill-opacity="0.12"/><path d="M13 12 V9 A5 5 0 0 1 23 9 V12"/><line x1="8" y1="18" x2="28" y2="18"/><circle cx="18" cy="22" r="1.2" fill="var(--primary)"/></svg>`,
+        grain: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 30 V10"/><path d="M18 24 C13 24 11 20 11 17 C15 17 18 20 18 24 Z" fill="var(--primary)" fill-opacity="0.16"/><path d="M18 24 C23 24 25 20 25 17 C21 17 18 20 18 24 Z" fill="var(--primary)" fill-opacity="0.16"/><path d="M18 17 C13 17 11 13 11 10 C15 10 18 13 18 17 Z" fill="var(--primary)" fill-opacity="0.16"/><path d="M18 17 C23 17 25 13 25 10 C21 10 18 13 18 17 Z" fill="var(--primary)" fill-opacity="0.16"/><path d="M18 10 C15.5 7 18 5 18 5 C18 5 20.5 7 18 10 Z" fill="var(--primary)" fill-opacity="0.25"/></svg>`,
+        sattu: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 17 H30 A12 11 0 0 1 6 17 Z" fill="var(--primary)" fill-opacity="0.14"/><path d="M10 17 Q18 9 26 17"/><path d="M22 14 L29 7"/></svg>`,
+        beans: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="13" cy="14" rx="4.5" ry="6.5" transform="rotate(-25 13 14)" fill="var(--primary)" fill-opacity="0.14"/><ellipse cx="23" cy="21" rx="4.5" ry="6.5" transform="rotate(20 23 21)" fill="var(--primary)" fill-opacity="0.14"/><circle cx="14" cy="25" r="2.2" fill="var(--primary)" fill-opacity="0.25"/></svg>`,
+        rice: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 H30 L26 28 H10 Z" fill="var(--primary)" fill-opacity="0.12"/><path d="M9 18 C10 11 26 11 27 18"/><path d="M14 14 Q15 11 17 13"/><path d="M19 14 Q21 11 22 13"/></svg>`,
+        seed: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="3" fill="var(--primary)" fill-opacity="0.18"/><circle cx="23" cy="12" r="2.5" fill="var(--primary)" fill-opacity="0.18"/><circle cx="18" cy="21" r="3.5" fill="var(--primary)" fill-opacity="0.18"/><circle cx="11" cy="24" r="2.2" fill="var(--primary)" fill-opacity="0.18"/><circle cx="25" cy="23" r="2.6" fill="var(--primary)" fill-opacity="0.18"/></svg>`,
+        leaf: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28 C8 15 16 7 28 7 C28 19 20 28 8 28 Z" fill="var(--primary)" fill-opacity="0.14"/><path d="M8 28 L23 13"/></svg>`,
+        honey: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="7" width="14" height="4" rx="1.5"/><path d="M12 11 H24 L27 17 V27 A3 3 0 0 1 24 30 H12 A3 3 0 0 1 9 27 V17 Z" fill="var(--primary)" fill-opacity="0.16"/><path d="M18 16 L22 18.5 V23 L18 25.5 L14 23 V18.5 Z"/></svg>`,
+        box: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 5 L29 11 V25 L18 31 L7 25 V11 Z" fill="var(--primary)" fill-opacity="0.1"/><path d="M7 11 L18 17 L29 11"/><path d="M18 17 V31"/></svg>`,
+        gift: `<svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="13" width="24" height="5" rx="1" fill="var(--primary)" fill-opacity="0.14"/><path d="M8 18 V29 H28 V18"/><path d="M18 13 V29"/><path d="M18 13 C14 13 11 10 13 8 C15 6 18 10 18 13 Z"/><path d="M18 13 C22 13 25 10 23 8 C21 6 18 10 18 13 Z"/></svg>`
+      };
+      return map[icon] || map.grain;
+    }
+
+    // Render Store Info
+    function renderHeaderInfo() {
+      const { name, address, callPhone, phone, hours } = state.config;
+      document.getElementById('storeTitle').textContent = name;
+      document.getElementById('footerStoreName').textContent = name;
+      document.getElementById('storeSubtitle').textContent = address;
+      document.getElementById('storeHoursDisplay').innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-[var(--primary)]"></span>खुल्ने समय: ${esc(hours)}`;
+
+      const callEl = document.getElementById('storeCallLink');
+      const callDigits = normalizePhoneForWa(callPhone);
+      if (callEl) {
+        callEl.textContent = callPhone || '9844786042';
+        callEl.href = callDigits ? `tel:+${callDigits}` : '#';
+      }
+
+      const waDigits = normalizePhoneForWa(phone);
+      const phoneEl = document.getElementById('storePhoneDisplay');
+      const pill = document.getElementById('phoneStatusPill');
+      if (waDigits) {
+        phoneEl.textContent = phone;
+        pill.textContent = 'सक्रिय';
+        pill.className = 'px-2 py-0.5 rounded-full text-xs bg-[var(--success)]/15 text-[var(--foreground)] border border-[var(--success)]/30';
+      } else {
+        phoneEl.textContent = 'सेट गरिएको छैन';
+        pill.textContent = 'नम्बर सेट गर्नुहोस्';
+        pill.className = 'px-2 py-0.5 rounded-full text-xs bg-[var(--warning)]/15 text-[var(--foreground)] border border-[var(--warning)]/30';
+      }
+    }
+
+    // Render Category Tabs
+    function renderCategoryTabs() {
+      const wrap = document.getElementById('categoryTabs');
+      wrap.innerHTML = CATEGORIES.map(cat => {
+        const count = cat.id === 'all'
+          ? state.products.length
+          : state.products.filter(p => p.category === cat.id).length;
+        const active = cat.id === activeCategory;
+        return `
+          <button
+            type="button"
+            role="tab"
+            aria-selected="${active}"
+            data-cat="${cat.id}"
+            class="shrink-0 px-3.5 py-2 rounded-full border text-xs font-medium transition cursor-pointer whitespace-nowrap ${
+              active
+                ? 'tab-active'
+                : 'bg-[var(--card)] border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-[var(--primary)]'
+            }"
+          >
+            ${esc(cat.label)} <span class="opacity-75 tabular-nums">(${toNe(count)})</span>
+          </button>
+        `;
+      }).join('');
+
+      wrap.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.cat;
+          renderCategoryTabs();
+          renderProducts();
+        });
+      });
+    }
+
+    // Filter products
+    function getFilteredProducts() {
+      const q = searchQuery.trim().toLowerCase();
+      return state.products.filter(p => {
+        if (activeCategory !== 'all' && p.category !== activeCategory) return false;
+        if (onlyAvailable && !p.available) return false;
+        if (!q) return true;
+        const hay = `${p.name} ${p.en || ''} ${p.desc || ''} ${p.origin || ''} ${getCategoryLabel(p.category)}`.toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    // Render Product Grid
+    function renderProducts() {
+      const list = getFilteredProducts();
+      const grid = document.getElementById('productGrid');
+      const empty = document.getElementById('emptyState');
+      document.getElementById('resultCount').textContent = `${toNe(list.length)} सामग्री`;
+
+      if (!list.length) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      grid.innerHTML = list.map(p => {
+        const cartItem = state.cart.find(c => c.id === p.id);
+        const qtyInCart = state.cart.filter(c => c.id === p.id).reduce((s, x) => s + x.qty, 0);
+        const priceHtml = state.config.showPrices
+          ? `<div class="leading-tight"><span class="text-sm sm:text-base font-bold text-[var(--foreground)] tabular-nums">${formatProductPrice(p)}</span><span class="text-xs text-[var(--muted-foreground)]">${p.priceMax ? '' : ' / ' + esc(p.unit)}</span>${p.priceSubnote ? `<div class="text-xs text-[var(--muted-foreground)] mt-0.5">${esc(p.priceSubnote)}</div>` : ''}</div>`
+          : `<span class="text-xs font-medium text-[var(--primary)]">मूल्यका लागि सोध्नुहोस्</span>`;
+
+        return `
+          <article class="product-card rounded-2xl bg-[var(--card)] border border-[var(--border)] p-4 flex flex-col justify-between gap-3 ${!p.available ? 'opacity-70' : ''}">
+            <div class="space-y-3">
+              <div class="flex items-start justify-between gap-3">
+                <button type="button" data-open-detail="${p.id}" class="w-14 h-14 rounded-xl bg-[var(--background)] border border-[var(--border)] flex items-center justify-center shrink-0 cursor-pointer hover:border-[var(--primary)] transition" aria-label="${esc(p.name)} विवरण हेर्नुहोस्">
+                  ${getProductSvg(p.icon)}
+                </button>
+                <div class="flex flex-wrap justify-end gap-1.5">
+                  ${p.badge ? `<span class="px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--primary)]/12 text-[var(--primary)]">${esc(p.badge)}</span>` : ''}
+                  ${!p.available ? `<span class="px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--error)]/12 text-[var(--error)]">सकिएको</span>` : ''}
+                </div>
+              </div>
+
+              <div class="space-y-1">
+                <div class="text-xs text-[var(--muted-foreground)]">${esc(getCategoryLabel(p.category))}</div>
+                <button type="button" data-open-detail="${p.id}" class="text-left text-base font-bold text-[var(--foreground)] hover:text-[var(--primary)] transition cursor-pointer leading-snug block">
+                  ${esc(p.name)}
+                </button>
+                <p class="text-xs text-[var(--muted-foreground)] line-clamp-2 leading-relaxed">
+                  ${esc(p.desc || '')}
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-2 border-t border-[var(--card-border)] flex items-center justify-between gap-2">
+              <div class="min-w-0">${priceHtml}</div>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <button type="button" data-open-detail="${p.id}" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition">
+                  विवरण
+                </button>
+                ${p.available ? (
+                  qtyInCart > 0 && !p.variants?.length ? `
+                    <div class="inline-flex items-center rounded-lg border border-[var(--primary)] bg-[var(--primary)]/10">
+                      <button type="button" data-dec="${p.id}" class="px-2 py-1 text-xs font-bold text-[var(--primary)] cursor-pointer">−</button>
+                      <span class="px-1.5 text-xs font-bold text-[var(--foreground)] tabular-nums">${toNe(qtyInCart)}</span>
+                      <button type="button" data-inc="${p.id}" class="px-2 py-1 text-xs font-bold text-[var(--primary)] cursor-pointer">+</button>
+                    </div>
+                  ` : `
+                    <button type="button" data-add="${p.id}" class="px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 cursor-pointer transition">
+                      ${qtyInCart > 0 ? `+ (${toNe(qtyInCart)})` : '+ थप्नुहोस्'}
+                    </button>
+                  `
+                ) : `
+                  <button type="button" disabled class="px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs text-[var(--muted-foreground)] cursor-not-allowed">
+                    उपलब्ध छैन
+                  </button>
+                `}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('[data-open-detail]').forEach(btn => {
+        btn.addEventListener('click', () => openDetail(btn.dataset.openDetail));
+      });
+      grid.querySelectorAll('[data-add]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const prod = state.products.find(x => x.id === btn.dataset.add);
+          if (prod && prod.variants && prod.variants.length > 1) {
+            addToCart(prod.id, prod.variants[0]);
+          } else {
+            addToCart(btn.dataset.add, prod?.variants?.[0] || '');
+          }
+        });
+      });
+      grid.querySelectorAll('[data-inc]').forEach(btn => {
+        btn.addEventListener('click', () => changeCartQty(btn.dataset.inc, '', 1));
+      });
+      grid.querySelectorAll('[data-dec]').forEach(btn => {
+        btn.addEventListener('click', () => changeCartQty(btn.dataset.dec, '', -1));
+      });
+    }
+
+    // Cart Logic
+    function addToCart(productId, variant = '') {
+      const prod = state.products.find(p => p.id === productId);
+      if (!prod || !prod.available) return;
+      const key = `${productId}::${variant}`;
+      const existing = state.cart.find(c => `${c.id}::${c.variant || ''}` === key);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.cart.push({ id: productId, variant, qty: 1 });
+      }
+      saveState();
+      updateCartUI();
+      renderProducts();
+      showToast(`"${prod.name}" कार्टमा थपियो`);
+    }
+
+    function changeCartQty(productId, variant, delta) {
+      const idx = state.cart.findIndex(c => c.id === productId && (c.variant || '') === (variant || ''));
+      if (idx === -1) return;
+      state.cart[idx].qty += delta;
+      if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+      saveState();
+      updateCartUI();
+      renderProducts();
+    }
+
+    function getCartTotal() {
+      return state.cart.reduce((sum, item) => {
+        const p = state.products.find(x => x.id === item.id);
+        return sum + (p ? getItemPrice(p, item.variant) * item.qty : 0);
+      }, 0);
+    }
+
+    function buildOrderMessage() {
+      const storeName = state.config.name || DEFAULT_CONFIG.name;
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const delivery = document.getElementById('deliveryMethod').value;
+      const address = document.getElementById('custAddress').value.trim();
+      const payment = document.getElementById('paymentMethod').value;
+      const note = document.getElementById('custNote').value.trim();
+
+      const lines = [
+        `नमस्ते *${storeName}*!`,
+        `म तल उल्लेखित सामान अर्डर गर्न चाहन्छु:`,
+        ``
+      ];
+
+      state.cart.forEach((item, i) => {
+        const p = state.products.find(x => x.id === item.id);
+        if (!p) return;
+        const vLabel = item.variant ? ` (${item.variant})` : '';
+        if (state.config.showPrices) {
+          const unitPrice = getItemPrice(p, item.variant);
+          const rangeTag = isRangeProduct(p) ? ` (डिजाइन अनुसार ${formatProductPrice(p)})` : '';
+          lines.push(`${i + 1}. ${p.name}${vLabel} × ${item.qty} ${p.unit} = ${formatRs(unitPrice * item.qty)}${rangeTag}`);
+        } else {
+          lines.push(`${i + 1}. ${p.name}${vLabel} × ${item.qty} ${p.unit}`);
+        }
+      });
+
+      if (state.config.showPrices) {
+        lines.push(``);
+        lines.push(`*अनुमानित जम्मा:* ${formatRs(getCartTotal())}`);
+      }
+      lines.push(``);
+      if (name) lines.push(`*नाम:* ${name}`);
+      if (phone) lines.push(`*फोन:* ${phone}`);
+      lines.push(`*डेलिभरी:* ${delivery}`);
+      if (address) lines.push(`*ठेगाना:* ${address}`);
+      lines.push(`*भुक्तानी:* ${payment}`);
+      if (note) lines.push(`*नोट:* ${note}`);
+      lines.push(``);
+      lines.push(`कृपया उपलब्धता र अन्तिम मूल्य पुष्टि गरिदिनुहोला। धन्यवाद!`);
+      return lines.join('\n');
+    }
+
+    function updateCartUI() {
+      const totalItems = state.cart.reduce((s, x) => s + x.qty, 0);
+      document.getElementById('cartCountBadge').textContent = toNe(totalItems);
+
+      const mobileBar = document.getElementById('mobileCartBar');
+      if (totalItems > 0) {
+        mobileBar.classList.remove('hidden');
+        document.getElementById('mobileCartSummary').textContent = state.config.showPrices
+          ? `${toNe(totalItems)} सामग्री · ${formatRs(getCartTotal())}`
+          : `${toNe(totalItems)} सामग्री छानिएको`;
+      } else {
+        mobileBar.classList.add('hidden');
+      }
+
+      const listEl = document.getElementById('cartItemsList');
+      const emptyEl = document.getElementById('cartEmptyMsg');
+      const checkoutEl = document.getElementById('cartCheckoutSection');
+      const footerEl = document.getElementById('cartFooter');
+
+      if (!state.cart.length) {
+        listEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        checkoutEl.classList.add('hidden');
+        footerEl.classList.add('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      checkoutEl.classList.remove('hidden');
+      footerEl.classList.remove('hidden');
+
+      listEl.innerHTML = state.cart.map(item => {
+        const p = state.products.find(x => x.id === item.id);
+        if (!p) return '';
+        const lineTotal = state.config.showPrices ? (isRangeProduct(p) ? `${formatRs(getItemPrice(p, item.variant) * item.qty)}+` : formatRs(getItemPrice(p, item.variant) * item.qty)) : 'सम्पर्क अनुसार';
+        return `
+          <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3 flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="text-xs font-semibold text-[var(--foreground)] truncate">${esc(p.name)}</div>
+              ${item.variant ? `<div class="text-xs text-[var(--muted-foreground)]">${esc(item.variant)}</div>` : ''}
+              <div class="text-xs text-[var(--primary)] font-medium tabular-nums mt-0.5">${lineTotal}</div>
+            </div>
+            <div class="inline-flex items-center rounded-lg border border-[var(--border)] bg-[var(--card)] shrink-0">
+              <button type="button" data-cdec="${p.id}" data-cvar="${esc(item.variant || '')}" class="px-2.5 py-1 text-xs font-bold text-[var(--foreground)] hover:text-[var(--primary)] cursor-pointer">−</button>
+              <span class="px-2 text-xs font-semibold tabular-nums">${toNe(item.qty)}</span>
+              <button type="button" data-cinc="${p.id}" data-cvar="${esc(item.variant || '')}" class="px-2.5 py-1 text-xs font-bold text-[var(--foreground)] hover:text-[var(--primary)] cursor-pointer">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      listEl.querySelectorAll('[data-cinc]').forEach(btn => {
+        btn.addEventListener('click', () => changeCartQty(btn.dataset.cinc, btn.dataset.cvar, 1));
+      });
+      listEl.querySelectorAll('[data-cdec]').forEach(btn => {
+        btn.addEventListener('click', () => changeCartQty(btn.dataset.cdec, btn.dataset.cvar, -1));
+      });
+
+      document.getElementById('cartTotalDisplay').textContent = state.config.showPrices
+        ? formatRs(getCartTotal())
+        : 'पसलबाट पुष्टि हुने';
+      document.getElementById('orderPreviewText').textContent = buildOrderMessage();
+    }
+
+    // Detail Modal
+    function openDetail(productId) {
+      const p = state.products.find(x => x.id === productId);
+      if (!p) return;
+      activeDetailProductId = productId;
+
+      document.getElementById('detailCategory').textContent = getCategoryLabel(p.category);
+      document.getElementById('detailTitle').textContent = p.name;
+      document.getElementById('detailSubtitle').textContent = p.en || '';
+      document.getElementById('detailIconBox').innerHTML = getProductSvg(p.icon);
+      const refreshDetailPrice = (selVar = '') => {
+        if (!state.config.showPrices) {
+          document.getElementById('detailPrice').textContent = 'मूल्यका लागि सम्पर्क गर्नुहोस्';
+          return;
+        }
+        if (selVar && p.variantPrices && Object.prototype.hasOwnProperty.call(p.variantPrices, selVar)) {
+          document.getElementById('detailPrice').textContent = `${formatRs(p.variantPrices[selVar])} (${selVar})`;
+        } else if (p.priceMax && Number(p.priceMax) > Number(p.price || 0)) {
+          document.getElementById('detailPrice').textContent = `${formatProductPrice(p)} / ${p.unit} (डिजाइन अनुसार)`;
+        } else {
+          document.getElementById('detailPrice').textContent = `${formatRs(p.price)} / ${p.unit}`;
+        }
+      };
+      refreshDetailPrice(p.variants && p.variants.length ? p.variants[0] : '');
+      document.getElementById('detailOrigin').textContent = p.origin ? `स्रोत: ${p.origin}` : '';
+
+      const stockBadge = document.getElementById('detailStockBadge');
+      if (p.available) {
+        stockBadge.textContent = 'स्टकमा उपलब्ध';
+        stockBadge.className = 'inline-block text-xs px-2 py-0.5 rounded-full bg-[var(--success)]/15 text-[var(--foreground)]';
+      } else {
+        stockBadge.textContent = 'हाल सकिएको';
+        stockBadge.className = 'inline-block text-xs px-2 py-0.5 rounded-full bg-[var(--error)]/15 text-[var(--error)]';
+      }
+
+      document.getElementById('detailDesc').textContent = p.desc || '';
+      document.getElementById('detailTipHeading').textContent = p.tipHeading || 'प्रयोग गर्ने तरिका';
+      document.getElementById('detailTip').textContent = p.tip || 'ताजा र सुरक्षित राख्न सुख्खा, हावा नछिर्ने भाँडामा राख्नुहोस्।';
+
+      const hl = document.getElementById('detailHighlights');
+      const items = (p.highlights && p.highlights.length) ? p.highlights : ['शुद्ध नेपाली उत्पादन', 'सफा र सुरक्षित प्याकिङ'];
+      hl.innerHTML = items.map(t => `<li>${esc(t)}</li>`).join('');
+
+      const vWrap = document.getElementById('detailVariantWrap');
+      const vSel = document.getElementById('detailVariantSelect');
+      if (p.variants && p.variants.length) {
+        vWrap.classList.remove('hidden');
+        vSel.innerHTML = p.variants.map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join('');
+        vSel.onchange = () => refreshDetailPrice(vSel.value);
+      } else {
+        vSel.onchange = null;
+        vWrap.classList.add('hidden');
+      }
+
+      const addBtn = document.getElementById('detailAddBtn');
+      addBtn.disabled = !p.available;
+      addBtn.className = p.available
+        ? 'flex-1 py-2.5 px-4 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-sm font-semibold hover:opacity-90 cursor-pointer transition'
+        : 'flex-1 py-2.5 px-4 rounded-xl bg-[var(--background)] border border-[var(--border)] text-sm text-[var(--muted-foreground)] cursor-not-allowed';
+
+      document.getElementById('detailModal').classList.remove('hidden');
+    }
+
+    // Settings Modal
+    function openSettings() {
+      document.getElementById('cfgName').value = state.config.name;
+      document.getElementById('cfgCallPhone').value = state.config.callPhone || '';
+      document.getElementById('cfgPhone').value = state.config.phone;
+      document.getElementById('cfgAddress').value = state.config.address;
+      document.getElementById('cfgHours').value = state.config.hours;
+      document.getElementById('cfgShowPrices').checked = state.config.showPrices;
+      renderPriceEditor();
+      document.getElementById('settingsModal').classList.remove('hidden');
+    }
+
+    function renderPriceEditor() {
+      const container = document.getElementById('priceEditorList');
+      container.innerHTML = state.products.map(p => `
+        <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-2.5 grid grid-cols-12 gap-2 items-center text-xs" data-eid="${p.id}">
+          <div class="col-span-12 sm:col-span-5 min-w-0">
+            <div class="font-semibold text-[var(--foreground)] truncate">${esc(p.name)}</div>
+            <div class="text-[var(--muted-foreground)]">${esc(getCategoryLabel(p.category))}</div>
+          </div>
+          <div class="col-span-4 sm:col-span-2">
+            <input type="number" min="0" data-field="price" value="${Number(p.price || 0)}" class="w-full px-2 py-1.5 rounded-lg bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] tabular-nums" aria-label="मूल्य" />
+          </div>
+          <div class="col-span-4 sm:col-span-2">
+            <input type="text" data-field="unit" value="${esc(p.unit)}" class="w-full px-2 py-1.5 rounded-lg bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]" aria-label="एकाइ" />
+          </div>
+          <div class="col-span-4 sm:col-span-3 flex items-center justify-end gap-2">
+            <label class="inline-flex items-center gap-1 cursor-pointer">
+              <input type="checkbox" data-field="available" ${p.available ? 'checked' : ''} class="accent-[var(--primary)]" />
+              <span>उपलब्ध</span>
+            </label>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function saveSettingsFromModal() {
+      state.config.name = document.getElementById('cfgName').value.trim() || DEFAULT_CONFIG.name;
+      state.config.callPhone = document.getElementById('cfgCallPhone').value.trim();
+      state.config.phone = document.getElementById('cfgPhone').value.trim();
+      state.config.address = document.getElementById('cfgAddress').value.trim() || DEFAULT_CONFIG.address;
+      state.config.hours = document.getElementById('cfgHours').value.trim() || DEFAULT_CONFIG.hours;
+      state.config.showPrices = document.getElementById('cfgShowPrices').checked;
+
+      document.querySelectorAll('#priceEditorList [data-eid]').forEach(row => {
+        const id = row.dataset.eid;
+        const p = state.products.find(x => x.id === id);
+        if (!p) return;
+        const priceVal = Number(row.querySelector('[data-field="price"]').value);
+        const unitVal = row.querySelector('[data-field="unit"]').value.trim();
+        const availVal = row.querySelector('[data-field="available"]').checked;
+        if (!Number.isNaN(priceVal) && priceVal >= 0) p.price = priceVal;
+        if (unitVal) p.unit = unitVal;
+        p.available = availVal;
+      });
+
+      saveState();
+      renderHeaderInfo();
+      renderCategoryTabs();
+      renderProducts();
+      updateCartUI();
+      document.getElementById('settingsModal').classList.add('hidden');
+      showToast('पसलको सेटिङ सुरक्षित भयो!');
+    }
+
+    // Event Listeners
+    document.getElementById('dismissNotice').addEventListener('click', () => {
+      document.getElementById('demoNotice').classList.add('hidden');
+    });
+    document.getElementById('openSettingsFromBanner').addEventListener('click', openSettings);
+    document.getElementById('openSettingsBtn').addEventListener('click', openSettings);
+    document.getElementById('closeSettingsBtn').addEventListener('click', () => document.getElementById('settingsModal').classList.add('hidden'));
+    document.getElementById('cancelSettingsBtn').addEventListener('click', () => document.getElementById('settingsModal').classList.add('hidden'));
+    document.getElementById('saveSettingsBtn').addEventListener('click', saveSettingsFromModal);
+
+    // Settings tabs
+    document.querySelectorAll('.stab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.stab-btn').forEach(b => {
+          b.className = 'stab-btn px-3 py-2 border-b-2 border-transparent text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer';
+        });
+        btn.className = 'stab-btn px-3 py-2 border-b-2 border-[var(--primary)] font-semibold text-[var(--foreground)] cursor-pointer';
+        document.querySelectorAll('.stab-panel').forEach(p => p.classList.add('hidden'));
+        document.getElementById('stab-' + btn.dataset.stab).classList.remove('hidden');
+      });
+    });
+
+    // Add new product
+    document.getElementById('addProdBtn').addEventListener('click', () => {
+      const name = document.getElementById('newProdName').value.trim();
+      if (!name) {
+        showToast('कृपया सामानको नाम लेख्नुहोस्');
+        return;
+      }
+      const cat = document.getElementById('newProdCat').value;
+      const iconByCat = { clothing: 'shirt', flour: 'grain', pulses: 'beans', traditional: 'leaf', combo: 'box' };
+      const prod = {
+        id: 'custom-' + Date.now(),
+        category: cat,
+        name,
+        en: document.getElementById('newProdEn').value.trim(),
+        price: Math.max(0, Number(document.getElementById('newProdPrice').value) || 0),
+        unit: document.getElementById('newProdUnit').value.trim() || 'पिस',
+        origin: 'स्थानीय उत्पादन',
+        available: true,
+        variants: [],
+        desc: document.getElementById('newProdDesc').value.trim() || 'शुद्ध नेपाली उत्पादन।',
+        tipHeading: 'प्रयोगको जानकारी',
+        tip: 'सुख्खा र सफा ठाउँमा राख्नुहोस्।',
+        highlights: ['नेपालका लागि नेपाली स्टोरको शुद्ध सामग्री'],
+        icon: iconByCat[cat] || 'grain'
+      };
+      state.products.unshift(prod);
+      saveState();
+      renderCategoryTabs();
+      renderProducts();
+      renderPriceEditor();
+      document.getElementById('newProdName').value = '';
+      document.getElementById('newProdEn').value = '';
+      document.getElementById('newProdPrice').value = '';
+      document.getElementById('newProdUnit').value = '';
+      document.getElementById('newProdDesc').value = '';
+      showToast(`"${name}" क्याटलगमा थपियो!`);
+    });
+
+    // Export / Reset
+    document.getElementById('exportConfigBtn').addEventListener('click', async () => {
+      const json = JSON.stringify({ config: state.config, products: state.products }, null, 2);
+      try {
+        await navigator.clipboard.writeText(json);
+        showToast('JSON ब्याकअप क्लिपबोर्डमा कपी भयो!');
+      } catch {
+        showToast('कपी गर्न सकिएन — कृपया म्यानुअल ब्याकअप लिनुहोस्');
+      }
+    });
+
+    document.getElementById('resetAllBtn').addEventListener('click', () => {
+      state = { config: { ...DEFAULT_CONFIG }, products: structuredClone(DEFAULT_PRODUCTS), cart: [] };
+      saveState();
+      renderHeaderInfo();
+      renderCategoryTabs();
+      renderProducts();
+      renderPriceEditor();
+      updateCartUI();
+      document.getElementById('settingsModal').classList.add('hidden');
+      showToast('सुरुको नमुना डेटामा फर्कियो');
+    });
+
+    // Search & filter
+    const searchInput = document.getElementById('searchInput');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+    searchInput.addEventListener('input', () => {
+      searchQuery = searchInput.value;
+      clearSearchBtn.classList.toggle('hidden', !searchQuery);
+      renderProducts();
+    });
+    clearSearchBtn.addEventListener('click', () => {
+      searchQuery = '';
+      searchInput.value = '';
+      clearSearchBtn.classList.add('hidden');
+      renderProducts();
+    });
+    document.getElementById('onlyAvailableToggle').addEventListener('change', (e) => {
+      onlyAvailable = e.target.checked;
+      renderProducts();
+    });
+    document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+      activeCategory = 'all';
+      searchQuery = '';
+      onlyAvailable = false;
+      searchInput.value = '';
+      clearSearchBtn.classList.add('hidden');
+      document.getElementById('onlyAvailableToggle').checked = false;
+      renderCategoryTabs();
+      renderProducts();
+    });
+
+    // Detail modal events
+    document.getElementById('closeDetailBtn').addEventListener('click', () => document.getElementById('detailModal').classList.add('hidden'));
+    document.getElementById('detailModal').addEventListener('click', (e) => {
+      if (e.target.id === 'detailModal') e.currentTarget.classList.add('hidden');
+    });
+    document.getElementById('detailAddBtn').addEventListener('click', () => {
+      if (!activeDetailProductId) return;
+      const p = state.products.find(x => x.id === activeDetailProductId);
+      const variant = (p?.variants?.length) ? document.getElementById('detailVariantSelect').value : '';
+      addToCart(activeDetailProductId, variant);
+      document.getElementById('detailModal').classList.add('hidden');
+    });
+
+    // Cart drawer events
+    const openCart = () => { updateCartUI(); document.getElementById('cartDrawer').classList.remove('hidden'); };
+    const closeCart = () => document.getElementById('cartDrawer').classList.add('hidden');
+    document.getElementById('openCartBtn').addEventListener('click', openCart);
+    document.getElementById('mobileCartBarBtn').addEventListener('click', openCart);
+    document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+    document.getElementById('cartDrawer').addEventListener('click', (e) => {
+      if (e.target.id === 'cartDrawer') closeCart();
+    });
+
+    ['custName', 'custPhone', 'deliveryMethod', 'custAddress', 'paymentMethod', 'custNote'].forEach(id => {
+      document.getElementById(id).addEventListener('input', () => {
+        document.getElementById('orderPreviewText').textContent = buildOrderMessage();
+      });
+    });
+
+    document.getElementById('clearCartBtn').addEventListener('click', () => {
+      state.cart = [];
+      saveState();
+      updateCartUI();
+      renderProducts();
+      showToast('कार्ट खाली गरियो');
+    });
+
+    document.getElementById('copyOrderBtn').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(buildOrderMessage());
+        showToast('अर्डर मेसेज कपी भयो!');
+      } catch {
+        showToast('कपी गर्न सकिएन');
+      }
+    });
+
+    document.getElementById('sendWhatsAppBtn').addEventListener('click', async () => {
+      const msg = buildOrderMessage();
+      const wa = normalizePhoneForWa(state.config.phone);
+      if (!wa) {
+        try { await navigator.clipboard.writeText(msg); } catch {}
+        showToast('अर्डर कपी भयो! पसल सेटिङमा WhatsApp नम्बर राख्नुहोस्।');
+        openSettings();
+        return;
+      }
+      const url = `https://wa.me/${wa}?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+
+    // Quick Header / Hero buttons
+    document.getElementById('quickWhatsAppBtn').addEventListener('click', () => {
+      const wa = normalizePhoneForWa(state.config.phone);
+      if (!wa) {
+        showToast('पहिले पसल सेटिङमा WhatsApp नम्बर राख्नुहोस्');
+        openSettings();
+        return;
+      }
+      const msg = `नमस्ते ${state.config.name}! म तपाईंको पसलका सामानबारे जानकारी लिन चाहन्छु।`;
+      window.open(`https://wa.me/${wa}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    });
+
+    document.getElementById('copyAddressBtn').addEventListener('click', async () => {
+      const text = `${state.config.name}, ${state.config.address}`;
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast('ठेगाना कपी भयो!');
+      } catch {
+        showToast(text);
+      }
+    });
+
+    // QR Info modal
+    document.getElementById('openQrTipsBtn').addEventListener('click', () => document.getElementById('qrTipsModal').classList.remove('hidden'));
+    document.getElementById('closeQrTipsBtn').addEventListener('click', () => document.getElementById('qrTipsModal').classList.add('hidden'));
+    document.getElementById('closeQrTipsBtn2').addEventListener('click', () => document.getElementById('qrTipsModal').classList.add('hidden'));
+    document.getElementById('qrTipsModal').addEventListener('click', (e) => {
+      if (e.target.id === 'qrTipsModal') e.currentTarget.classList.add('hidden');
+    });
+
+    // Init
+    renderHeaderInfo();
+    renderCategoryTabs();
+    renderProducts();
+    updateCartUI();
+  </script>
+</body>
+</html>
